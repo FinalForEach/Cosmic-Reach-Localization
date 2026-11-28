@@ -163,5 +163,9 @@
   "multiplayerLanLabel": "LAN-servere",
   "fullscreenModeButton": "Fullskjermsmodus: ",
   "fullscreenExclusive": "Eksklusiv",
-  "fullscreenBorderless": "Kantløs"
+  "fullscreenBorderless": "Kantløs",
+  "Umbra_Sky": "Umbra-himmel",
+  "gamemode_spectator": "Tilskuer",
+  "zone_base:umbra": "Umbra",
+  "zone_base:city_255": "By 255"
 }
