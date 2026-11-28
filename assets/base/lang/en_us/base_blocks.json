@@ -230,5 +230,7 @@
     "base:luminous_fruit::blue": "Blue Luminous Fruit",
     "base:luminous_fruit::spring_green": "Spring Green Luminous Fruit",
     "base:luminous_fruit::violet": "Violet Luminous Fruit",
-    "base:entangled_monolith": "Entangled Monolith"
+    "base:entangled_monolith": "Entangled Monolith",
+    "base:item_scanner": "Item Scanner",
+    "base:eye_sensor": "Eye Sensor"
 }

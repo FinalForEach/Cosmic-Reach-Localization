@@ -163,7 +163,5 @@
   "multiplayerLanLabel": "LAN Servers",
   "fullscreenModeButton": "Fullscreen Mode: ",
   "fullscreenExclusive": "Exclusive",
-  "fullscreenBorderless": "Borderless",
-  "base:item_scanner": "Item Scanner",
-  "base:eye_sensor": "Eye Sensor"
+  "fullscreenBorderless": "Borderless"
 }
