@@ -20,5 +20,9 @@
     "blueprintShow": "Vis",
     "blueprintPause": "pause",
     "blueprintResume": "Fortsett",
-    "blueprintCancel": "Avbryt"
+    "blueprintCancel": "Avbryt",
+    "itemScannerModeInteraction": "Modus: samhandling",
+    "itemScannerModeWorld": "Modus: verden",
+    "itemScannerFilterWhitelist": "Filter: hvitelist",
+    "itemScannerFilterBlacklist": "Filter: svartelist"
 }
