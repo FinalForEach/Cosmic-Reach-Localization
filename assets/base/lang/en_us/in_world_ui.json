@@ -20,5 +20,9 @@
     "blueprintShow": "Show",
     "blueprintPause": "Pause",
     "blueprintResume": "Resume",
-    "blueprintCancel": "Cancel"
+    "blueprintCancel": "Cancel",
+    "itemScannerModeInteraction": "Mode: Interaction",
+    "itemScannerModeWorld": "Mode: World",
+    "itemScannerFilterWhitelist": "Filter: Whitelist",
+    "itemScannerFilterBlacklist": "Filter: Blacklist"
 }

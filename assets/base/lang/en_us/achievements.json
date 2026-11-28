@@ -15,6 +15,8 @@
     "achievement_desc_base:jetpack": "Equip a jetpack.",
     "achievement_base:light_show": "Light Show",
     "achievement_desc_base:light_show": "Recolor a laser gun in a workbench.",
+    "achievement_base:eye_see_you": "Eye See You",
+    "achievement_desc_base:eye_see_you": "Stare directly at an Umbra Eye.",
     "achievementUnlocked": "Unlocked",
     "achievementLocked": "Locked",
     "achievementRequires": "Requires"
