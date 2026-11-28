@@ -220,5 +220,18 @@
     "base:luminous_fruit::cyan": "Cyan glødefrukt",
     "base:luminous_fruit::blue": "Blå glødefrukt",
     "base:luminous_fruit::spring_green": "Vårgrønn glødefrukt",
-    "base:luminous_fruit::violet": "Fiolett glødefrukt"
+    "base:luminous_fruit::violet": "Fiolett glødefrukt",
+    "base:phase_glass": "Faseglass",
+    "base:grass_umbra": "Umbra-gress",
+    "base:magnet": "Magnet",
+    "base:grass_blades_umbra": "Umbra-gresstrå",
+    "base:grass_blades_umbra::tall": "Høyt umbra-gresstrå",
+    "base:flower_cosmos::umbra": "Umbra-pyntekorg",
+    "base:flower_lavender::umbra": "Umbra-lavendel",
+    "base:flower_red_spider_lily": "Rød edderkopplilje",
+    "base:flower_red_spider_lily::lux": "Rød lux-edderkopplilje",
+    "base:flower_red_spider_lily::umbra": "Rød umbra-edderkopplilje",
+    "base:entangled_monolith": "Nedvokst monolitt",
+    "base:item_scanner": "Gjenstandskanner",
+    "base:eye_sensor": "Øyesensor"
 }
