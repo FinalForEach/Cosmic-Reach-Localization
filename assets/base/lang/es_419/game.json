@@ -164,7 +164,5 @@
   "multiplayerLanLabel": "Servidores en LAN",
   "fullscreenModeButton": "Modo de pantalla completa: ",
   "fullscreenExclusive": "Exclusiva",
-  "fullscreenBorderless": "Sin bordes",
-  "base:item_scanner": "Escáner de objetos",
-  "base:eye_sensor": "Sensor ocular"
+  "fullscreenBorderless": "Sin bordes"
 }
