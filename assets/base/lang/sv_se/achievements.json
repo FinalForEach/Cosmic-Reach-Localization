@@ -17,5 +17,7 @@
     "achievement_base:jetpack": "Privatjet... Pack",
     "achievement_desc_base:jetpack": "Ta på dig ett jetpack.",
     "achievement_base:light_show": "Ljusshow",
-    "achievement_desc_base:light_show": "Färga om ett lasergäver i en arbetsbänk."
+    "achievement_desc_base:light_show": "Färga om ett lasergäver i en arbetsbänk.",
+    "achievement_base:eye_see_you": "Blottad För Ögat",
+    "achievement_desc_base:eye_see_you": "Stirra direkt på ett Umbra-öga."
 }
