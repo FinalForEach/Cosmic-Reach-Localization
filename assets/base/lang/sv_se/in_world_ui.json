@@ -20,5 +20,9 @@
     "blueprintPause": "Pausa",
     "blueprintResume": "Återuppta",
     "blueprintCancel": "Avbryt",
-    "dispenserShoot": "Avfyra!"
+    "dispenserShoot": "Avfyra!",
+    "itemScannerModeInteraction": "Läge: Interaktion",
+    "itemScannerModeWorld": "Läge: Värld",
+    "itemScannerFilterWhitelist": "Filter: Inbjudningslista",
+    "itemScannerFilterBlacklist": "Filter: Förbudslista"
 }
