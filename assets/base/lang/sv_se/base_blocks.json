@@ -208,5 +208,18 @@
     "base:chair::wood": "Trästol",
     "base:chair::gold": "Guldstol",
     "base:chair::swivel": "Snurrstol",
-    "base:chair::stool": "Pall"
+    "base:chair::stool": "Pall",
+    "base:phase_glass": "Phase Glass",
+    "base:grass_umbra": "Umbragräs",
+    "base:magnet": "Magnet",
+    "base:grass_blades_umbra": "Umbras Grässtrån",
+    "base:grass_blades_umbra::tall": "Umbras Höga Grässtrån",
+    "base:flower_cosmos::umbra": "Umbras Kosmosblomma",
+    "base:flower_lavender::umbra": "Umbras Lavendel",
+    "base:flower_red_spider_lily": "Röd Spindellilja",
+    "base:flower_red_spider_lily::lux": "Lux Röda Spindellilja",
+    "base:flower_red_spider_lily::umbra": "Umbras Röda Spindellilja",
+    "base:entangled_monolith": "Insnarad Monolit",
+    "base:item_scanner": "Sakskannare",
+    "base:eye_sensor": "Ögonsensor"
 }
