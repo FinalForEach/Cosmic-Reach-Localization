@@ -163,5 +163,9 @@
   "multiplayerLanLabel": "LAN-sørvarar…",
   "fullscreenModeButton": "Fullskjermsmodus: ",
   "fullscreenExclusive": "Eksklusiv",
-  "fullscreenBorderless": "Kantlaus"
+  "fullscreenBorderless": "Kantlaus",
+  "Umbra_Sky": "Umbra-himmel",
+  "gamemode_spectator": "Tilskodar",
+  "zone_base:umbra": "Umbra",
+  "zone_base:city_255": "By 255"
 }
