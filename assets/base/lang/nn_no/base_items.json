@@ -63,5 +63,9 @@
     "base:syringe": "Sprøyte",
     "base:blueprint": "Planteikning",
     "base:paper": "Papir",
-    "base:spawn_disk_builder_drone": "Konstruksjonsdrone"
+    "base:spawn_disk_builder_drone": "Konstruksjonsdrone",
+    "base:spawn_disk_haunted_hand": "Framkallediskett for heimsøkt hand",
+    "base:spawn_disk_umbra_eye": "Framkallediskett for umbra-auge",
+    "base:eye_lens": "Augelinse",
+    "base:keycard": "Nykelkort"
 }
