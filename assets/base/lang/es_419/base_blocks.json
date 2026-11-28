@@ -230,5 +230,7 @@
     "base:luminous_fruit::blue": "Fruta luminosa azul",
     "base:luminous_fruit::spring_green": "Fruta luminosa verde primavera",
     "base:luminous_fruit::violet": "Fruta luminosa violeta",
-    "base:entangled_monolith": "Monolito entrelazado"
+    "base:entangled_monolith": "Monolito entrelazado",
+    "base:item_scanner": "Escáner de objetos",
+    "base:eye_sensor": "Sensor ocular"
 }
