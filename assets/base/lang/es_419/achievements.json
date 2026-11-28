@@ -15,6 +15,8 @@
     "achievement_desc_base:jetpack": "Equípate un jetpack.",
     "achievement_base:light_show": "Distinguir de color",
     "achievement_desc_base:light_show": "Cambia el color de una pistola láser en una mesa de trabajo.",
+    "achievement_base:eye_see_you": "Veo, veo",
+    "achievement_desc_base:eye_see_you": "Mira fijamente a un ojo de Umbra.",
     "achievementUnlocked": "Desbloqueado",
     "achievementLocked": "Bloqueado",
     "achievementRequires": "Requiere"
