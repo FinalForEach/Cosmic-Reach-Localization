@@ -1,10 +1,10 @@
 {
     "base:air": "Powietrze",
     "base:debug": "Blok debugowania",
-    
     "base:c4": "C4",
     "base:rubber_block": "Blok gumy",
     "base:mob_telepad": "Lądowisko wrogów",
+    "base:entangled_monolith": "Monolit uwikłania",
     
     "base:stone_gravel": "Żwir",
     "base:stone_shale": "Łupek ilasty",
@@ -36,6 +36,9 @@
         "base:grass_blades": "Źdźbła trawy",
     "base:grass_lux": "Trawa z Luxu",
         "base:grass_blades_lux": "Źdzbła trawy z Luxu",
+    "base:grass_umbra": "Trawa z Umbry",
+        "base:grass_blades_umbra": "Źdzbła trawy z Umbry",
+        "base:grass_blades_umbra::tall": "Wysokie żdzbła trawy z Umbry",
     "base:sand": "Piasek",
         "base:glass": "Szkło",
         "base:table_pedestal_glass": "Szklany piedestał",  
@@ -93,9 +96,14 @@
     "base:tomato": "Pomidor",
     "base:planteater_flower": "Kwiat roślinojada",
     "base:flower_cosmos": "Kwiat kosmosu",
-    "base:flower_cosmos::lux": "Kwiat kosmosu z Luxu",
+        "base:flower_cosmos::lux": "Kwiat kosmosu z Luxu",
+        "base:flower_cosmos::umbra": "Kwiat kosmosu z Umbry",
     "base:flower_lavender": "Kwiat lawendy",
-    "base:flower_lavender::lux": "Kwiat lawendy z Luxu",
+        "base:flower_lavender::lux": "Kwiat lawendy z Luxu",
+        "base:flower_lavender::umbra": "Kwiat lawendy z Umbry",
+    "base:flower_red_spider_lily": "Czerwona pajęcza lilia",
+        "base:flower_red_spider_lily::lux": "Czerwona pajęcza lilia z Luxu",
+        "base:flower_red_spider_lily::umbra": "Czerwona pajęcza lilia z Umbry",
 
     "base:luxshroom_small": "Mały luxogrzyb",
         "base:luxshroom_small::blue": "Mały niebieski luxogrzyb",
@@ -219,7 +227,12 @@
     "base:conveyor_belt": "Taśma produkcyjna",
         "base:splitter_belt": "Taśma rozdzielająca",
     "base:chute": "Zsyp",
+    "base:item_scanner": "Skaner przedmiotów",
+    "base:eye_sensor": "Czujnik oka",
     
+    "base:magnet": "Magnes",
+    "base:phase_glass": "Szkło fazowe",
+
     "base:piston": "Tłok",
         "base:piston::suction": "Tłok z przyssawką",
         "base:piston::heavy": "Tłok dużych obciążeń",
