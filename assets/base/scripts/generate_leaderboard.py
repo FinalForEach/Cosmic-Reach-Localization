@@ -9,8 +9,12 @@ FONT_START_MARKER = "<!-- FONT_COVERAGE_START -->"
 FONT_END_MARKER = "<!-- FONT_COVERAGE_END -->"
 IGNORED_KEYS = {"$schema", "metadata"}
 
-# Template checkerboard blue colors used for unimplemented/misaligned glyph slots.
-TEMPLATE_BLUES = {(0, 179, 255), (0, 15, 255)}
+# Template checkerboard blue colors and their opposite-hue orange counterparts.
+BLUE_TO_ORANGE = {
+    (0, 179, 255): (255, 76, 0),
+    (0, 15, 255): (255, 240, 0),
+}
+TEMPLATE_COLORS = set(BLUE_TO_ORANGE.keys()) | set(BLUE_TO_ORANGE.values())
 
 SPECIAL_FONT_SHEETS = {
     0x0000: "cosmic-reach-font-0000-basic.png",
@@ -76,7 +80,7 @@ def font_sheet_name(block_start: int) -> str:
 
 
 def load_valid_glyphs(sheet_path: Path) -> set[int] | None:
-    """Return set of 0..255 cell indices with drawn glyphs (non-empty and no template blue), or None if missing."""
+    """Return set of 0..255 cell indices with drawn glyphs (non-empty and no template colors), or None if missing."""
     if not sheet_path.is_file():
         return None
     img = Image.open(sheet_path).convert("RGBA")
@@ -88,12 +92,41 @@ def load_valid_glyphs(sheet_path: Path) -> set[int] | None:
         cell = img.crop((col * cw, row * ch, (col + 1) * cw, (row + 1) * ch))
         if cell.getchannel("A").getbbox() is None:
             continue
-        has_blue = any(
-            a > 0 and (r, g, b) in TEMPLATE_BLUES for r, g, b, a in cell.getdata()
+        has_template = any(
+            a > 0 and (r, g, b) in TEMPLATE_COLORS for r, g, b, a in cell.getdata()
         )
-        if not has_blue:
+        if not has_template:
             valid.add(idx)
     return valid
+
+
+def highlight_missing_glyphs_orange(
+    font_dir: Path, sheet_missing_indices: dict[str, set[int]]
+) -> list[Path]:
+    """Recolor template blue pixels to opposite-hue orange in needed missing cells."""
+    modified: list[Path] = []
+    for sname, indices in sorted(sheet_missing_indices.items()):
+        sheet_path = font_dir / sname
+        if not sheet_path.is_file():
+            continue
+        img = Image.open(sheet_path).convert("RGBA")
+        pixels = img.load()
+        cw, ch = img.width // 16, img.height // 16
+        changed = False
+        for idx in indices:
+            row, col = divmod(idx, 16)
+            x0, y0 = col * cw, row * ch
+            for y in range(y0, y0 + ch):
+                for x in range(x0, x0 + cw):
+                    r, g, b, a = pixels[x, y]
+                    if a > 0 and (r, g, b) in BLUE_TO_ORANGE:
+                        nr, ng, nb = BLUE_TO_ORANGE[(r, g, b)]
+                        pixels[x, y] = (nr, ng, nb, a)
+                        changed = True
+        if changed:
+            img.save(sheet_path)
+            modified.append(sheet_path)
+    return modified
 
 
 def progress_bar(ratio: float, width: int = 10) -> str:
@@ -165,10 +198,13 @@ def build_leaderboard_markdown(lang_root: Path, base_lang: str = "en_us") -> str
     return "\n".join(lines)
 
 
-def build_font_coverage_markdown(lang_root: Path, font_dir: Path) -> str:
+def build_font_coverage_markdown(
+    lang_root: Path, font_dir: Path, mark_orange: bool = False
+) -> str:
     sheet_cache: dict[str, set[int] | None] = {}
     lang_issues: list[tuple[str, str, set[str], set[str]]] = []
     sheet_issues: dict[str, dict] = {}
+    sheet_missing_indices: dict[str, set[int]] = {}
     all_chars: set[str] = set()
     all_missing_chars: set[str] = set()
 
@@ -202,6 +238,7 @@ def build_font_coverage_markdown(lang_root: Path, font_dir: Path) -> str:
             elif (cp % 256) not in valid_glyphs:
                 missing_chars.add(ch)
                 all_missing_chars.add(ch)
+                sheet_missing_indices.setdefault(sname, set()).add(cp % 256)
                 entry = sheet_issues.setdefault(
                     sname, {"status": "Missing glyphs", "langs": set(), "chars": set()}
                 )
@@ -210,6 +247,9 @@ def build_font_coverage_markdown(lang_root: Path, font_dir: Path) -> str:
 
         if missing_sheets or missing_chars:
             lang_issues.append((code, name, missing_sheets, missing_chars))
+
+    if mark_orange and sheet_missing_indices:
+        highlight_missing_glyphs_orange(font_dir, sheet_missing_indices)
 
     total_chars = len(all_chars)
     covered_chars = total_chars - len(all_missing_chars)
@@ -315,7 +355,9 @@ def main() -> None:
     args = parser.parse_args()
 
     leaderboard_section = build_leaderboard_markdown(args.lang_dir, args.base_lang)
-    font_section = build_font_coverage_markdown(args.lang_dir, args.font_dir)
+    font_section = build_font_coverage_markdown(
+        args.lang_dir, args.font_dir, mark_orange=not args.dry_run
+    )
     if args.dry_run:
         print(leaderboard_section)
         print()
