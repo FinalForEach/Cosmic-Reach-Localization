@@ -1,6 +1,6 @@
+import argparse
 import json
 from pathlib import Path
-import click
 
 START_MARKER = "<!-- LEADERBOARD_START -->"
 END_MARKER = "<!-- LEADERBOARD_END -->"
@@ -112,44 +112,41 @@ def update_readme(readme_path: Path, section: str) -> None:
     readme_path.write_text(updated, encoding="utf-8")
 
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
+def main() -> None:
+    repo_root = Path(__file__).resolve().parents[3]
+    parser = argparse.ArgumentParser(
+        description="Generate the translation completion leaderboard for README.md."
+    )
+    parser.add_argument(
+        "--lang-dir",
+        type=Path,
+        default=repo_root / "assets" / "base" / "lang",
+        help="Path to the lang directory.",
+    )
+    parser.add_argument(
+        "--readme",
+        type=Path,
+        default=repo_root / "README.md",
+        help="Path to README.md.",
+    )
+    parser.add_argument(
+        "--base-lang",
+        default="en_us",
+        help="Reference language code (default: en_us).",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Print the generated markdown instead of updating README.md.",
+    )
+    args = parser.parse_args()
 
-
-@click.command()
-@click.option(
-    "--lang-dir",
-    type=click.Path(path_type=Path, file_okay=False, exists=True),
-    default=REPO_ROOT / "assets" / "base" / "lang",
-    show_default=True,
-    help="Path to the lang directory.",
-)
-@click.option(
-    "--readme",
-    type=click.Path(path_type=Path, dir_okay=False, exists=True),
-    default=REPO_ROOT / "README.md",
-    show_default=True,
-    help="Path to README.md.",
-)
-@click.option(
-    "--base-lang",
-    default="en_us",
-    show_default=True,
-    help="Reference language code.",
-)
-@click.option(
-    "--dry-run",
-    is_flag=True,
-    default=False,
-    help="Print the generated markdown instead of updating README.md.",
-)
-def main(lang_dir: Path, readme: Path, base_lang: str, dry_run: bool) -> None:
-    """Generate the translation completion leaderboard for README.md."""
-    section = build_leaderboard_markdown(lang_dir, base_lang)
-    if dry_run:
-        click.echo(section)
+    section = build_leaderboard_markdown(args.lang_dir, args.base_lang)
+    if args.dry_run:
+        print(section)
     else:
-        update_readme(readme, section)
-        click.echo(f"Updated {readme}")
+        update_readme(args.readme, section)
+        print(f"Updated {args.readme}")
 
 
 if __name__ == "__main__":
