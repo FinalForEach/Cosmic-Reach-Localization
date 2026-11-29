@@ -151,6 +151,10 @@
     "fullscreenBorderless": "Gränslöst",
     "Lux_Sky": "Lux Himmel",
     "zone_base:lux": "Lux",
-    "cloudsButton": "Moln: "
+    "cloudsButton": "Moln: ",
+    "Umbra_Sky": "Umbrasky",
+    "gamemode_spectator": "Åskådare",
+    "zone_base:umbra": "Umbra",
+    "zone_base:city_255": "Stad 255"
     
 }
