@@ -13,5 +13,7 @@
     "achievement_desc_base:light_show": "Endre fargen på en laserpistol i en arbeidsbenk.",
     "achievementUnlocked": "Låst opp",
     "achievementLocked": "Låst",
-    "achievementRequires": "Krevst"
+    "achievementRequires": "Krevst",
+    "achievement_base:eye_see_you": "Eg augnar deg",
+    "achievement_desc_base:eye_see_you": "Stir rett in i eit umbra-auge."
 }

@@ -25,6 +25,8 @@
     "base:sapphire": "Safir",
     "base:corn": "Maiskolbe",
     "base:corn_kernels": "Maiskorn",
+    "base:tomato": "Tomat",
+    "base:tomato_seeds": "Tomatfrø",
     "base:debug_wrench": "Avlusarnøkkel",
     "base:steak": "Biff",
     "base:manure": "Gjødsel",
@@ -61,5 +63,9 @@
     "base:syringe": "Sprøyte",
     "base:blueprint": "Planteikning",
     "base:paper": "Papir",
-    "base:spawn_disk_builder_drone": "Konstruksjonsdrone"
+    "base:spawn_disk_builder_drone": "Konstruksjonsdrone",
+    "base:spawn_disk_haunted_hand": "Framkallediskett for heimsøkt hand",
+    "base:spawn_disk_umbra_eye": "Framkallediskett for umbra-auge",
+    "base:eye_lens": "Augelinse",
+    "base:keycard": "Nykelkort"
 }

@@ -2,6 +2,7 @@
     "remoteControlMobNameInputLabel": "Namn:",
     "workbenchItemNameLabel": "Gjenstandsnamn:",
     "laserEmitterShoot": "Skyt!",
+    "dispenserShoot": "Utkast!",
     "inventoryCrafting": "Emning",
     "inventoryEquipment": "Utstyr",
     "inventoryAchievements": "Bragder",
@@ -19,5 +20,9 @@
     "blueprintShow": "Vis",
     "blueprintPause": "pause",
     "blueprintResume": "Hald fram",
-    "blueprintCancel": "Avbryt"
+    "blueprintCancel": "Avbryt",
+    "itemScannerModeInteraction": "Modus: samhandling",
+    "itemScannerModeWorld": "Modus: verda",
+    "itemScannerFilterWhitelist": "Filter: kvitelist",
+    "itemScannerFilterBlacklist": "Filter: svartelist"
 }
