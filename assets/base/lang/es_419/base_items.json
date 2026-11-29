@@ -63,5 +63,9 @@
     "base:syringe": "Jeringa",
     "base:blueprint": "Proyecto",
     "base:paper": "Papel",
-    "base:spawn_disk_builder_drone": "Dron constructor"
+    "base:spawn_disk_builder_drone": "Dron constructor",
+    "base:spawn_disk_haunted_hand": "Disco de creación de mano",
+    "base:spawn_disk_umbra_eye": "Disco de creación de ojo de Umbra",
+    "base:eye_lens": "Cristalino",
+    "base:keycard": "Tarjeta de acceso"
 }
