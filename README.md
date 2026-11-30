@@ -66,11 +66,11 @@ Completion relative to `en_us` (544 keys).
 | Rank | Language | Code | Progress | Keys |
 | :---: | :--- | :--- | :--- | ---: |
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 544 / 544 |
+| 🥇 | Français (Canada) | `fr_ca` | `██████████` 100.0% | 544 / 544 |
 | 🥇 | Norsk bokmål | `nb_no` | `██████████` 100.0% | 544 / 544 |
 | 🥇 | Português | `pt_pt` | `██████████` 100.0% | 544 / 544 |
 | 🥈 | Español (América Latina) | `es_419` | `██████████` 99.8% | 543 / 544 |
 | 🥉 | Polski | `pl_pl` | `██████████` 99.6% | 542 / 544 |
-| 4 | Français (Canada) | `fr_ca` | `██████████` 99.3% | 540 / 544 |
 | 4 | Norsk nynorsk | `nn_no` | `██████████` 99.3% | 540 / 544 |
 | 5 | Português (Brasil) | `pt_br` | `██████████` 99.1% | 539 / 544 |
 | 6 | Svenska (Sverige) | `sv_se` | `██████████` 95.6% | 520 / 544 |
