@@ -158,5 +158,9 @@
     "fullscreenBorderless": "Sans bordures",
     "Lux_Sky": "Ciel Luxéen",
     "zone_base:lux": "Lux",
-    "cloudsButton": "Nuages : "
+    "cloudsButton": "Nuages : ",
+    "Umbra_Sky": "Ciel d'Ombre",
+    "gamemode_spectator": "Spectateur",
+    "zone_base:umbra": "Ombre",
+    "zone_base:city_255": "Ville 255"
 }
