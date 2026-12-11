@@ -62,10 +62,15 @@
     "base:cell_tundramel": "Célula de Tundramelo",
     "base:syringe": "Seringa",
     "base:blueprint": "Planta",
+    "base:layer_blueprint": "Planta de Camada",
+    "base:layer_removal_blueprint": "Planta de Remoção de Camada",
+    "base:area_blueprint": "Planta de Área",
+    "base:area_removal_blueprint": "Planta de Remoção de Área",
     "base:paper": "Papel",
     "base:spawn_disk_builder_drone": "Drone Construtor",
     "base:spawn_disk_haunted_hand": "Disco de Geração de Mão",
     "base:spawn_disk_umbra_eye": "Disco de Geração de Olho Umbral",
     "base:eye_lens": "Lente Ocular",
-    "base:keycard": "Cartão de Acesso"
+    "base:keycard": "Cartão de Acesso",
+    "base:spawn_disk_hauler": "Disco de Geração de Transportador"
 }
