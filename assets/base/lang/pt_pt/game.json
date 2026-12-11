@@ -163,5 +163,14 @@
     "multiplayerLanLabel": "Servidores LAN",
     "fullscreenModeButton": "Modo de Tela Cheia: ",
     "fullscreenExclusive": "Exclusivo",
-    "fullscreenBorderless": "Sem Bordas"
+    "fullscreenBorderless": "Sem Bordas",
+    "replaySpectatorName": "Reprodutor de Espectador",
+    "worldSelectReplayPrefix": "[Reproduzir]",
+    "worldDescriptionReplayGamemode": "Espectator (Reprodução)",
+    "worldDescriptionReplayType": "Reprodução ({0})",
+    "optionsCategoryGraphics": "Gráficos",
+    "optionsCategoryAudio": "Áudio",
+    "optionsCategoryControls": "Controlos",
+    "optionsCategoryGame": "Jogo",
+    "multiplayerDeleteConfirm": "Eliminar"
 }
