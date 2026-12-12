@@ -163,5 +163,14 @@
   "multiplayerLanLabel": "LAN Servers",
   "fullscreenModeButton": "Fullscreen Mode: ",
   "fullscreenExclusive": "Exclusive",
-  "fullscreenBorderless": "Borderless"
+  "fullscreenBorderless": "Borderless",
+  "replaySpectatorName": "Replay Spectator",
+  "worldSelectReplayPrefix": "[Replay] ",
+  "worldDescriptionReplayGamemode": "Spectator (Replay)",
+  "worldDescriptionReplayType": "Replay ({0})",
+  "optionsCategoryGraphics": "Graphics",
+  "optionsCategoryAudio": "Audio",
+  "optionsCategoryControls": "Controls",
+  "optionsCategoryGame": "Game",
+  "multiplayerDeleteConfirm": "Delete"
 }
