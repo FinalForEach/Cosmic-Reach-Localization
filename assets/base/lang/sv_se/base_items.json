@@ -64,5 +64,10 @@
     "base:spawn_disk_haunted_hand": "Hand - Spawn Disk",
     "base:spawn_disk_umbra_eye": "Umbraöga - Spawn Disk",
     "base:eye_lens": "Ögonlins",
-    "base:keycard": "Nyckelkort"
+    "base:keycard": "Nyckelkort",
+    "base:layer_blueprint": "Lagerritning",
+    "base:layer_removal_blueprint": "Lagerborttagningsritning",
+    "base:area_blueprint": "Arearitning",
+    "base:area_removal_blueprint": "Areaborttagningsritning",
+    "base:spawn_disk_hauler": "Kånkare - Spawn Disk"
 }
