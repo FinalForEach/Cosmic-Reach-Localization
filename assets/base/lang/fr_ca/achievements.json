@@ -17,5 +17,7 @@
     "achievement_base:jetpack": "Réacteur personel... dorsal",
     "achievement_desc_base:jetpack": "S'équiper d'un réacteur dorsal.",
     "achievement_base:light_show": "Spectacle lumineux",
-    "achievement_desc_base:light_show": "Recolorer un fusil laser dans un établi."
+    "achievement_desc_base:light_show": "Recolorer un fusil laser dans un établi.",
+    "achievement_base:eye_see_you": "Œil te vois",
+    "achievement_desc_base:eye_see_you": "Regardez drette vers l'œil d'un Ombre."
 }

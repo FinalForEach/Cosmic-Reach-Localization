@@ -220,5 +220,18 @@
     "base:chair::wood": "Chaise en bois",
     "base:chair::gold": "Chaise en or",
     "base:chair::swivel": "Chaise tournante",
-    "base:chair::stool": "Tabouret"
+    "base:chair::stool": "Tabouret",
+    "base:phase_glass": "Verre traversable",
+    "base:grass_umbra": "Verre ombré",
+    "base:magnet": "Aimant",
+    "base:grass_blades_umbra": "Brins d'herbe de l'Ombre",
+    "base:grass_blades_umbra::tall": "Grands brins d'herbe de l'Ombre",
+    "base:flower_cosmos::umbra": "Fleur du cosmos de l'Ombre",
+    "base:flower_lavender::umbra": "Fleur de lavande de l'Ombre",
+    "base:flower_red_spider_lily": "Lis araignée rouge",
+    "base:flower_red_spider_lily::lux": "Lis araignée rouge de Lux",
+    "base:flower_red_spider_lily::umbra": "Lis araignée rouge de l'Ombre",
+    "base:entangled_monolith": "Monolithe émmêlé",
+    "base:item_scanner": "Scanneur d'item",
+    "base:eye_sensor": "Capteur d'œil"
 }

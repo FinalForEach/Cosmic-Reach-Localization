@@ -113,9 +113,9 @@ Completion relative to `en_us` (566 keys).
 <!-- LEADERBOARD_END -->
 
 <!-- FONT_COVERAGE_START -->
-## Font Coverage (70.0%)
+## Font Coverage (70.1%)
 
-993 / 1418 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
+995 / 1420 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
 
 | Language | Code | Missing Sheets | Missing Characters | Sample |
 | :--- | :--- | ---: | ---: | :--- |
