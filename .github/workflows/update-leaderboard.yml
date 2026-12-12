@@ -8,8 +8,13 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-leaderboard
+  cancel-in-progress: false
+
 jobs:
   update-leaderboard:
+    if: github.repository == 'FinalForEach/Cosmic-Reach-Localization'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
