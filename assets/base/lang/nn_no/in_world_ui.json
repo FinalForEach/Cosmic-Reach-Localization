@@ -24,5 +24,13 @@
     "itemScannerModeInteraction": "Modus: samhandling",
     "itemScannerModeWorld": "Modus: verda",
     "itemScannerFilterWhitelist": "Filter: kvitelist",
-    "itemScannerFilterBlacklist": "Filter: svartelist"
+    "itemScannerFilterBlacklist": "Filter: svartelist",
+    "itemHologramOffsetDistance": "Avstand",
+    "itemHologramDistanceFormat": "Avstand: %.2f",
+    "itemHologramItemSize": "Gjenstandsstorleik",
+    "itemHologramSizeFormat": "Storleik: %.1fx",
+    "itemHologramRotationSpeed": "Rotasjonsfart",
+    "itemHologramSpeedFormat": "Fart: %.1fx",
+    "itemHologramColorModeMonochrome": "Fargemodus: Monokromt",
+    "itemHologramColorModeFullColor": "Fargemodus: Normale farger"
 }

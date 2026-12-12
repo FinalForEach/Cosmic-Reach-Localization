@@ -14,10 +14,10 @@
     "achievement_base:jetpack": "Privat flyvning... fra ryggen",
     "achievement_desc_base:jetpack": "Ta på en flyvesekk.",
     "achievement_base:light_show": "Laserlys",
+    "achievement_base:eye_see_you": "Jeg øyner deg",
     "achievement_desc_base:light_show": "Endre fargen på en laserpistol i en arbeidsbenk.",
+    "achievement_desc_base:eye_see_you": "Stirr rett inn i et umbra-øye.",
     "achievementUnlocked": "Låst opp",
     "achievementLocked": "Låst",
-    "achievementRequires": "Kreves",
-    "achievement_base:eye_see_you": "Jeg øyner deg",
-    "achievement_desc_base:eye_see_you": "Stirr rett inn i et umbra-øye."
+    "achievementRequires": "Kreves"
 }
