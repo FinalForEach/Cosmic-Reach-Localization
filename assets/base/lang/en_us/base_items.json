@@ -62,10 +62,15 @@
     "base:cell_tundramel": "Tundramel Cell",
     "base:syringe": "Syringe",
     "base:blueprint": "Blueprint",
+    "base:layer_blueprint": "Layer Blueprint",
+    "base:layer_removal_blueprint": "Layer Removal Blueprint",
+    "base:area_blueprint": "Area Blueprint",
+    "base:area_removal_blueprint": "Area Removal Blueprint",
     "base:paper": "Paper",
     "base:spawn_disk_builder_drone": "Constructor Drone",
     "base:spawn_disk_haunted_hand": "Hand Spawn Disk",
     "base:spawn_disk_umbra_eye": "Umbra Eye Spawn Disk",
     "base:eye_lens": "Eye Lens",
-    "base:keycard": "Keycard"
+    "base:keycard": "Keycard",
+    "base:spawn_disk_hauler": "Hauler Spawn Disk"
 }

@@ -61,7 +61,7 @@ When creating a pull request MAKE SURE THAT:
 <!-- LEADERBOARD_START -->
 ## Translation Leaderboard
 
-Completion relative to `en_us` (544 keys).
+Completion relative to `en_us` (566 keys).
 
 | Rank | Language | Code | Progress | Keys |
 | :---: | :--- | :--- | :--- | ---: |
