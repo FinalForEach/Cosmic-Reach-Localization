@@ -66,6 +66,7 @@ Completion relative to `en_us` (566 keys).
 | Rank | Language | Code | Progress | Keys |
 | :---: | :--- | :--- | :--- | ---: |
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 566 / 566 |
+| 🥈 | Français (Canada) | `fr_ca` | `██████████` 96.1% | 544 / 566 |
 | 🥈 | Norsk bokmål | `nb_no` | `██████████` 96.1% | 544 / 566 |
 | 🥈 | Português | `pt_pt` | `██████████` 96.1% | 544 / 566 |
 | 🥉 | Español (América Latina) | `es_419` | `██████████` 95.9% | 543 / 566 |
@@ -75,59 +76,60 @@ Completion relative to `en_us` (566 keys).
 | 7 | Svenska (Sverige) | `sv_se` | `█████████░` 91.9% | 520 / 566 |
 | 8 | Deutsch | `de_de` | `█████████░` 91.2% | 516 / 566 |
 | 8 | Русский | `ru_ru` | `█████████░` 91.2% | 516 / 566 |
-| 9 | Français (Canada) | `fr_ca` | `█████████░` 90.6% | 513 / 566 |
-| 10 | Español (España) | `es_es` | `████████░░` 80.4% | 455 / 566 |
-| 10 | Italiano | `it_it` | `████████░░` 80.4% | 455 / 566 |
-| 11 | Ελληνικά | `el_el` | `████████░░` 78.4% | 444 / 566 |
-| 12 | 日本語 | `ja_jp` | `████████░░` 75.1% | 425 / 566 |
-| 13 | Cymraeg | `cy_gb` | `███████░░░` 74.7% | 423 / 566 |
-| 14 | Indonesia | `id_id` | `███████░░░` 70.7% | 400 / 566 |
-| 15 | Türkçe | `tr_tr` | `███████░░░` 68.6% | 388 / 566 |
-| 16 | Magyar | `hu_hu` | `██████░░░░` 63.3% | 358 / 566 |
-| 17 | Čeština | `cs_cz` | `██████░░░░` 57.8% | 327 / 566 |
-| 18 | 한국어 | `ko_kr` | `██████░░░░` 56.5% | 320 / 566 |
-| 19 | Română (România) | `ro_ro` | `█████░░░░░` 54.9% | 311 / 566 |
-| 20 | Français | `fr_fr` | `█████░░░░░` 45.1% | 255 / 566 |
-| 20 | Українська | `uk_ua` | `█████░░░░░` 45.1% | 255 / 566 |
-| 21 | Cebuano (Pilipinas) | `ceb_ph` | `████░░░░░░` 42.9% | 243 / 566 |
-| 21 | Filipino (Filipinas) | `fil_ph` | `████░░░░░░` 42.9% | 243 / 566 |
-| 21 | Tagalog (Pilipinas) | `tl_ph` | `████░░░░░░` 42.9% | 243 / 566 |
-| 22 | 简体中文 (中国大陆) | `zh_cn` | `████░░░░░░` 41.2% | 233 / 566 |
-| 23 | Nederlands | `nl_nl` | `████░░░░░░` 39.6% | 224 / 566 |
-| 24 | Hrvatski | `hr_hr` | `████░░░░░░` 39.2% | 222 / 566 |
-| 25 | English (United Kingdom) | `en_gb` | `████░░░░░░` 39.0% | 221 / 566 |
-| 26 | suomi | `fi_fi` | `████░░░░░░` 38.2% | 216 / 566 |
-| 27 | eesti | `et_et` | `████░░░░░░` 38.0% | 215 / 566 |
-| 28 | toki pona | `tok` | `████░░░░░░` 36.2% | 205 / 566 |
-| 29 | Esperanto | `eo_eo` | `██░░░░░░░░` 21.6% | 122 / 566 |
-| 30 | Беларуская | `bel_bel` | `██░░░░░░░░` 21.2% | 120 / 566 |
-| 31 | Български | `bg_bg` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 31 | Dansk (Danmark) | `da_dk` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 31 | Latviešu | `lv_lv` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 31 | Sicilianu | `scn_it` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 31 | Slovenčina (Slovensko) | `sk_sk` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 31 | Српски | `sr_sp` | `██░░░░░░░░` 17.7% | 100 / 566 |
-| 32 | Català | `ca_ca` | `██░░░░░░░░` 17.5% | 99 / 566 |
-| 32 | Nederlands (België) | `nl_be` | `██░░░░░░░░` 17.5% | 99 / 566 |
-| 33 | English (Pirate) | `en_pirate` | `██░░░░░░░░` 16.3% | 92 / 566 |
+| 9 | Español (España) | `es_es` | `████████░░` 80.4% | 455 / 566 |
+| 9 | Italiano | `it_it` | `████████░░` 80.4% | 455 / 566 |
+| 10 | Ελληνικά | `el_el` | `████████░░` 78.4% | 444 / 566 |
+| 11 | 日本語 | `ja_jp` | `████████░░` 75.1% | 425 / 566 |
+| 12 | Cymraeg | `cy_gb` | `███████░░░` 74.7% | 423 / 566 |
+| 13 | Indonesia | `id_id` | `███████░░░` 70.7% | 400 / 566 |
+| 14 | Türkçe | `tr_tr` | `███████░░░` 68.6% | 388 / 566 |
+| 15 | Magyar | `hu_hu` | `██████░░░░` 63.3% | 358 / 566 |
+| 16 | Čeština | `cs_cz` | `██████░░░░` 57.8% | 327 / 566 |
+| 17 | 한국어 | `ko_kr` | `██████░░░░` 56.5% | 320 / 566 |
+| 18 | Română (România) | `ro_ro` | `█████░░░░░` 54.9% | 311 / 566 |
+| 19 | Français | `fr_fr` | `█████░░░░░` 45.1% | 255 / 566 |
+| 19 | Українська | `uk_ua` | `█████░░░░░` 45.1% | 255 / 566 |
+| 20 | Cebuano (Pilipinas) | `ceb_ph` | `████░░░░░░` 42.9% | 243 / 566 |
+| 20 | Filipino (Filipinas) | `fil_ph` | `████░░░░░░` 42.9% | 243 / 566 |
+| 20 | Tagalog (Pilipinas) | `tl_ph` | `████░░░░░░` 42.9% | 243 / 566 |
+| 21 | 简体中文 (中国大陆) | `zh_cn` | `████░░░░░░` 41.2% | 233 / 566 |
+| 22 | Nederlands | `nl_nl` | `████░░░░░░` 39.6% | 224 / 566 |
+| 23 | Hrvatski | `hr_hr` | `████░░░░░░` 39.2% | 222 / 566 |
+| 24 | English (United Kingdom) | `en_gb` | `████░░░░░░` 39.0% | 221 / 566 |
+| 25 | suomi | `fi_fi` | `████░░░░░░` 38.2% | 216 / 566 |
+| 26 | eesti | `et_et` | `████░░░░░░` 38.0% | 215 / 566 |
+| 27 | toki pona | `tok` | `████░░░░░░` 36.2% | 205 / 566 |
+| 28 | Esperanto | `eo_eo` | `██░░░░░░░░` 21.6% | 122 / 566 |
+| 29 | Беларуская | `bel_bel` | `██░░░░░░░░` 21.2% | 120 / 566 |
+| 30 | Български | `bg_bg` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 30 | Dansk (Danmark) | `da_dk` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 30 | Latviešu | `lv_lv` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 30 | Sicilianu | `scn_it` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 30 | Slovenčina (Slovensko) | `sk_sk` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 30 | Српски | `sr_sp` | `██░░░░░░░░` 17.7% | 100 / 566 |
+| 31 | Català | `ca_ca` | `██░░░░░░░░` 17.5% | 99 / 566 |
+| 31 | Nederlands (België) | `nl_be` | `██░░░░░░░░` 17.5% | 99 / 566 |
+| 32 | English (Pirate) | `en_pirate` | `██░░░░░░░░` 16.3% | 92 / 566 |
 <!-- LEADERBOARD_END -->
 
 <!-- FONT_COVERAGE_START -->
-## Font Coverage (70.0%)
+## Font Coverage (69.9%)
 
-993 / 1418 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
+993 / 1420 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
 
 | Language | Code | Missing Sheets | Missing Characters | Sample |
 | :--- | :--- | ---: | ---: | :--- |
 | 한국어 | `ko_kr` | 39 | 358 | `가갈감강개거검것게겨격결경계고곡곧공과관괄광괭괴구국굳궁그글` … (+328 more) |
 | 日本語 | `ja_jp` | 0 | 43 | `撃替槽歩氷溶炎炭燃由硫秘粉粒粘結続線績缶肥自船花落装説護起近` … (+13 more) |
 | 简体中文 (中国大陆) | `zh_cn` | 0 | 26 | `摧播枪橡沥渲激炭煤皮砖素编聊肤胶路辉输连通量钟门附频` |
+| Français (Canada) | `fr_ca` | 0 | 2 | `Œœ` |
 
 <details>
-<summary>Missing / incomplete font sheets (74 sheets)</summary>
+<summary>Missing / incomplete font sheets (75 sheets)</summary>
 
 | Font Sheet | Status | Languages | Characters |
 | :--- | :--- | :--- | :--- |
+| `cosmic-reach-font-0100-extended-A.png` | Missing glyphs | `fr_ca` | `Œœ` |
 | `cosmic-reach-font-6400.png` | Missing glyphs | `ja_jp`, `zh_cn` | `摧撃播` |
 | `cosmic-reach-font-6600.png` | Missing glyphs | `ja_jp` | `替` |
 | `cosmic-reach-font-6700.png` | Missing glyphs | `zh_cn` | `枪` |
