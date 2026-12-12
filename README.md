@@ -72,7 +72,7 @@ Completion relative to `en_us` (566 keys).
 | 4 | Polski | `pl_pl` | `██████████` 95.8% | 542 / 566 |
 | 5 | Norsk nynorsk | `nn_no` | `██████████` 95.4% | 540 / 566 |
 | 6 | Português (Brasil) | `pt_br` | `██████████` 95.2% | 539 / 566 |
-| 7 | Svenska (Sverige) | `sv_se` | `█████████░` 91.9% | 520 / 566 |
+| 7 | Svenska (Sverige) | `sv_se` | `█████████░` 92.8% | 525 / 566 |
 | 8 | Deutsch | `de_de` | `█████████░` 91.2% | 516 / 566 |
 | 8 | Русский | `ru_ru` | `█████████░` 91.2% | 516 / 566 |
 | 9 | Français (Canada) | `fr_ca` | `█████████░` 90.6% | 513 / 566 |
