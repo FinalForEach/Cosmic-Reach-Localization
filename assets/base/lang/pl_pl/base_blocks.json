@@ -231,7 +231,7 @@
     "base:eye_sensor": "Czujnik oka",
     
     "base:magnet": "Magnes",
-    "base:phase_glass": "Szkło fazowe",
+    "base:phase_glass": "Przenikalne szkło",
 
     "base:piston": "Tłok",
         "base:piston::suction": "Tłok z przyssawką",
