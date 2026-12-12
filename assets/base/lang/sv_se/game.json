@@ -45,7 +45,7 @@
     "Sprint": "Springa",
     "Prone": "Krypa",
     "Inventory": "Förvaring",
-    "Drop_Item": "Släpp objekt",
+    "Drop_Item": "Släpp föremål",
     "Hide_UI": "Dölj användargränssnitt",
     "Screenshot": "Skärmdump",
     "Debug_Info": "Felsökningsinfo",
@@ -155,6 +155,15 @@
     "Umbra_Sky": "Umbrasky",
     "gamemode_spectator": "Åskådare",
     "zone_base:umbra": "Umbra",
-    "zone_base:city_255": "Stad 255"
+    "zone_base:city_255": "Stad 255",
+    "replaySpectatorName": "Repris Åskådare",
+    "worldSelectReplayPrefix": "[Repris] ",
+    "worldDescriptionReplayGamemode": "Åskådare (Repris)",
+    "worldDescriptionReplayType": "Repris ({0})",
+    "optionsCategoryGraphics": "Grafik",
+    "optionsCategoryAudio": "Ljud",
+    "optionsCategoryControls": "Kontrollfunktioner",
+    "optionsCategoryGame": "Spel",
+    "multiplayerDeleteConfirm": "Radera"
     
 }
