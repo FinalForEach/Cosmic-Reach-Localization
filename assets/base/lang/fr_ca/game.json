@@ -82,6 +82,9 @@
     "Open_Worlds_Directory": "Ouvrir le répertoire des mondes",
     "YT_Channel": "Visionner les devlogs sur youtube.com/@finalforeach",
     "Game_version_prealpha": "Cosmic Reach version pré-alpha-",
+    "Game_version_alpha": "Cosmic Reach version alpha-",
+    "Game_version_beta": "Cosmic Reach version beta-",
+    "Game_version_release": "Cosmic Reach version ",
     "MAC_warning": "AVERTISSEMENT : Les Macs ne sont pas pris en charge pour le moment. Il est peu probable que le jeu fonctionne.",
     "Controller": "Manette",
     "Controllers": "Manettes",
@@ -158,5 +161,10 @@
     "fullscreenBorderless": "Sans bordures",
     "Lux_Sky": "Ciel Luxéen",
     "zone_base:lux": "Lux",
-    "cloudsButton": "Nuages : "
+    "cloudsButton": "Nuages : ",
+    "Umbra_Sky": "Ciel d'Ombre",
+    "gamemode_spectator": "Spectateur",
+    "zone_base:umbra": "Ombre",
+    "zone_base:city_255": "Ville 255",
+    "Space_Sky": "Ciel spacial"
 }

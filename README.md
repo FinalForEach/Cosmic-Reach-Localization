@@ -68,7 +68,6 @@ Completion relative to `en_us` (566 keys).
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 566 / 566 |
 | 🥇 | Polski | `pl_pl` | `██████████` 100.0% | 566 / 566 |
 | 🥈 | Norsk bokmål | `nb_no` | `██████████` 96.1% | 544 / 566 |
-| 🥈 | Português | `pt_pt` | `██████████` 96.1% | 544 / 566 |
 | 🥉 | Español (América Latina) | `es_419` | `██████████` 95.9% | 543 / 566 |
 | 4 | Norsk nynorsk | `nn_no` | `██████████` 95.4% | 540 / 566 |
 | 5 | Português (Brasil) | `pt_br` | `██████████` 95.2% | 539 / 566 |
@@ -113,9 +112,9 @@ Completion relative to `en_us` (566 keys).
 <!-- LEADERBOARD_END -->
 
 <!-- FONT_COVERAGE_START -->
-## Font Coverage (70.0%)
+## Font Coverage (70.1%)
 
-993 / 1418 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
+995 / 1420 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
 
 | Language | Code | Missing Sheets | Missing Characters | Sample |
 | :--- | :--- | ---: | ---: | :--- |

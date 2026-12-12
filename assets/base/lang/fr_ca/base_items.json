@@ -64,5 +64,9 @@
     "base:paper": "Papier",
     "base:spawn_disk_builder_drone": "Drone constructeur",
     "base:tomato": "Tomate",
-    "base:tomato_seeds": "Graines de tomate"
+    "base:tomato_seeds": "Graines de tomate",
+    "base:spawn_disk_haunted_hand": "Disquette de frai de Main",
+    "base:spawn_disk_umbra_eye": "Disquette de frai d'Œil d'Ombre",
+    "base:eye_lens": "Lentille oculaire",
+    "base:keycard": "Carte-clé"
 }

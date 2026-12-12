@@ -20,5 +20,9 @@
     "blueprintPause": "Suspendre",
     "blueprintResume": "Reprendre",
     "blueprintCancel": "Annuler",
-    "dispenserShoot": "Tirer !"
+    "dispenserShoot": "Tirer !",
+    "itemScannerModeInteraction": "Mode : Intéraction",
+    "itemScannerModeWorld": "Mode: Monde",
+    "itemScannerFilterWhitelist": "Filtre : Liste blanche",
+    "itemScannerFilterBlacklist": "Filtre : Liste noir"
 }
