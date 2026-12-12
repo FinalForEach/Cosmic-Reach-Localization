@@ -9,6 +9,7 @@
     "base:spawn_disk_tundramel": "Dysk startowy tundramela",
     "base:spawn_disk_haunted_hand": "Dysk startowy upiornej dłoni",
     "base:spawn_disk_umbra_eye": "Dysk startowy oka Umbry",
+    "base:spawn_disk_hauler": "Dysk startowy transpoetera",
 
     "base:stick": "Patyk",
     "base:ingot_aluminium": "Sztabka aluminium",
@@ -32,6 +33,10 @@
     "base:cardboard_sheet": "Arkusz tektury",
     "base:paper": "Papier",
     "base:blueprint": "Schemat",
+        "base:layer_blueprint": "Schemat warstwy",
+        "base:layer_removal_blueprint": "Schemat rozbiórki warstwy",
+        "base:area_blueprint": "Schemat obszaru",
+        "base:area_removal_blueprint": "Schemat rozbiórki obszaru",
     "base:starch": "Skrobia",
     "base:starch_slurry": "Zawiesina skrobniowa",
     "base:microchip": "Mikrochip",
@@ -71,5 +76,5 @@
     "base:milk_can": "Kanka mleka",
     "base:cheese_piece": "Kawałek sera",
     "base:steak": "Stek",
-    "base:lux_sap": "Sok z Lux"
+    "base:lux_sap": "Żywica z Luxu"
 }
