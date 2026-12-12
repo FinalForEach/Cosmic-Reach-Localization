@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/game.schema.json",
-  "metadata":
-  {
+  "metadata": {
     "name": "Norsk bokmål",
     "fallbacks": ["nn_no"]
   },
@@ -44,6 +43,7 @@
   "Saving": "Lagrer...",
   "Dynamic_Sky": "Dynamisk himmel",
   "Lux_Sky": "Lux-himmel",
+  "Umbra_Sky": "Umbra-himmel",
   "Space_Day": "Romdag",
   "Space_Sky": "Romhimmel",
   "Dark_Night": "Mørk natt",
@@ -134,6 +134,7 @@
   "createWorldGamemode": "Spillmodus:",
   "gamemode_survival": "Overlevelse",
   "gamemode_creative": "Kreativ",
+  "gamemode_spectator": "Tilskuer",
   "zone_base:earth": "Jorden",
   "zone_base:flat": "Flat verden",
   "zone_base:moon": "Månen",
@@ -142,6 +143,8 @@
   "mobUnnamed": "Navnløs skapning",
   "zone_base:earth_legacy": "Jorden (Tidligere versjon)",
   "zone_base:lux": "Lux",
+  "zone_base:umbra": "Umbra",
+  "zone_base:city_255": "By 255",
   "comingSoon": "Kommer snart…",
   "langSelectionSearch": "Søk etter språk…",
   "worldDescriptionName": "Verdensnavn:",
@@ -164,8 +167,13 @@
   "fullscreenModeButton": "Fullskjermsmodus: ",
   "fullscreenExclusive": "Eksklusiv",
   "fullscreenBorderless": "Kantløs",
-  "Umbra_Sky": "Umbra-himmel",
-  "gamemode_spectator": "Tilskuer",
-  "zone_base:umbra": "Umbra",
-  "zone_base:city_255": "By 255"
+  "replaySpectatorName": "Gjennspill tilskuer",
+  "worldSelectReplayPrefix": "[Gjennspill] ",
+  "worldDescriptionReplayGamemode": "Tilskuer (Gjennspiller)",
+  "worldDescriptionReplayType": "Gjennspilling ({0})",
+  "optionsCategoryGraphics": "Grafikk",
+  "optionsCategoryAudio": "Audio",
+  "optionsCategoryControls": "Kontroller",
+  "optionsCategoryGame": "Spillet",
+  "multiplayerDeleteConfirm": "Slett"
 }

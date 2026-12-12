@@ -62,10 +62,15 @@
     "base:cell_tundramel": "Tundramedarcelle",
     "base:syringe": "Sprøyte",
     "base:blueprint": "Planteikning",
+    "base:layer_blueprint": "Planteikningslag",
+    "base:layer_removal_blueprint": "Planteikninglagfjerning",
+    "base:area_blueprint": "Områdeplanteikning",
+    "base:area_removal_blueprint": "Områdeplanteikningsfjerning",
     "base:paper": "Papir",
     "base:spawn_disk_builder_drone": "Konstruksjonsdrone",
     "base:spawn_disk_haunted_hand": "Framkallediskett for heimsøkt hand",
     "base:spawn_disk_umbra_eye": "Framkallediskett for umbra-auge",
     "base:eye_lens": "Augelinse",
-    "base:keycard": "Nykelkort"
+    "base:keycard": "Nykelkort",
+    "base:spawn_disk_hauler": "Framkallediskett for robotbille"
 }

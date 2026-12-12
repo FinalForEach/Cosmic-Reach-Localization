@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/game.schema.json",
-  "metadata":
-  {
+  "metadata": {
     "name": "Norsk nynorsk",
     "fallbacks": ["nb_no"]
   },
@@ -44,6 +43,7 @@
   "Saving": "Lagrar...",
   "Dynamic_Sky": "Dynamisk himmel",
   "Lux_Sky": "Lux-himmel",
+  "Umbra_Sky": "Umbra-himmel",
   "Space_Day": "Romdag",
   "Space_Sky": "Romhimmel",
   "Dark_Night": "Mørk natt",
@@ -134,6 +134,7 @@
   "createWorldGamemode": "Spelmodus:",
   "gamemode_survival": "Overleving",
   "gamemode_creative": "Kreative",
+  "gamemode_spectator": "Tilskodar",
   "zone_base:earth": "Jorda",
   "zone_base:flat": "Flat verd",
   "zone_base:moon": "Månen",
@@ -142,6 +143,8 @@
   "mobUnnamed": "Namnlaus skapning",
   "zone_base:earth_legacy": "Jorda (Tidlegare versjon)",
   "zone_base:lux": "Lux",
+  "zone_base:umbra": "Umbra",
+  "zone_base:city_255": "By 255",
   "comingSoon": "Kjem snart…",
   "langSelectionSearch": "Søk etter mål…",
   "worldDescriptionName": "Verdsnamn:",
@@ -164,8 +167,13 @@
   "fullscreenModeButton": "Fullskjermsmodus: ",
   "fullscreenExclusive": "Eksklusiv",
   "fullscreenBorderless": "Kantlaus",
-  "Umbra_Sky": "Umbra-himmel",
-  "gamemode_spectator": "Tilskodar",
-  "zone_base:umbra": "Umbra",
-  "zone_base:city_255": "By 255"
+  "replaySpectatorName": "Gjennspel tilskodar",
+  "worldSelectReplayPrefix": "[Gjennspel] ",
+  "worldDescriptionReplayGamemode": "Tilskodar (Gjennspelar)",
+  "worldDescriptionReplayType": "Gjennspel ({0})",
+  "optionsCategoryGraphics": "Grafikk",
+  "optionsCategoryAudio": "Ljod",
+  "optionsCategoryControls": "Kontrollar",
+  "optionsCategoryGame": "Spelet",
+  "multiplayerDeleteConfirm": "Slett"
 }
