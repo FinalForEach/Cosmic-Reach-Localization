@@ -67,6 +67,7 @@ Completion relative to `en_us` (566 keys).
 | :---: | :--- | :--- | :--- | ---: |
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 566 / 566 |
 | 🥇 | Português | `pt_pt` | `██████████` 100.0% | 566 / 566 |
+| 🥈 | Français (Canada) | `fr_ca` | `██████████` 96.1% | 544 / 566 |
 | 🥈 | Norsk bokmål | `nb_no` | `██████████` 96.1% | 544 / 566 |
 | 🥉 | Español (América Latina) | `es_419` | `██████████` 95.9% | 543 / 566 |
 | 4 | Polski | `pl_pl` | `██████████` 95.8% | 542 / 566 |
