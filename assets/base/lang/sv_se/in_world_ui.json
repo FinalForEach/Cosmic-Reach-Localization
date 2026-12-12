@@ -24,5 +24,13 @@
     "itemScannerModeInteraction": "Läge: Interaktion",
     "itemScannerModeWorld": "Läge: Värld",
     "itemScannerFilterWhitelist": "Filter: Inbjudningslista",
-    "itemScannerFilterBlacklist": "Filter: Förbudslista"
+    "itemScannerFilterBlacklist": "Filter: Förbudslista",
+    "itemHologramOffsetDistance": "Avstånd",
+    "itemHologramDistanceFormat": "Distans: %.2f",
+    "itemHologramItemSize": "Föremålets Storlek",
+    "itemHologramSizeFormat": "Storlek: %.1fx",
+    "itemHologramRotationSpeed": "Rotationshastighet",
+    "itemHologramSpeedFormat": "Hastighet: %.1fx",
+    "itemHologramColorModeMonochrome": "Färgläge: Monokrom",
+    "itemHologramColorModeFullColor": "Färgläge: Full Färg"
 }
