@@ -70,8 +70,8 @@ Completion relative to `en_us` (566 keys).
 | 🥇 | Norsk nynorsk | `nn_no` | `██████████` 100.0% | 566 / 566 |
 | 🥇 | Polski | `pl_pl` | `██████████` 100.0% | 566 / 566 |
 | 🥇 | Português | `pt_pt` | `██████████` 100.0% | 566 / 566 |
-| 🥈 | Français (Canada) | `fr_ca` | `██████████` 96.1% | 544 / 566 |
-| 🥉 | Español (América Latina) | `es_419` | `██████████` 95.9% | 543 / 566 |
+| 🥈 | Español (América Latina) | `es_419` | `██████████` 99.8% | 565 / 566 |
+| 🥉 | Français (Canada) | `fr_ca` | `██████████` 96.1% | 544 / 566 |
 | 4 | Português (Brasil) | `pt_br` | `██████████` 95.2% | 539 / 566 |
 | 5 | Svenska (Sverige) | `sv_se` | `█████████░` 91.9% | 520 / 566 |
 | 6 | Deutsch | `de_de` | `█████████░` 91.2% | 516 / 566 |
