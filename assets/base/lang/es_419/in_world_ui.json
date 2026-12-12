@@ -24,5 +24,13 @@
     "itemScannerModeInteraction": "Modo: Interacción",
     "itemScannerModeWorld": "Modo: Mundo",
     "itemScannerFilterWhitelist": "Filtro: Lista blanca",
-    "itemScannerFilterBlacklist": "Filtro: Lista negra"
+    "itemScannerFilterBlacklist": "Filtro: Lista negra",
+    "itemHologramOffsetDistance": "Distancia de desplazamiento",
+    "itemHologramDistanceFormat": "Distancia: %.2f",
+    "itemHologramItemSize": "Tamaño del objeto",
+    "itemHologramSizeFormat": "Tamaño: %.1fx",
+    "itemHologramRotationSpeed": "Velocidad de rotación",
+    "itemHologramSpeedFormat": "Velocidad: %.1fx",
+    "itemHologramColorModeMonochrome": "Modo de color: Monocromático",
+    "itemHologramColorModeFullColor": "Modo de color: A todo color"
 }

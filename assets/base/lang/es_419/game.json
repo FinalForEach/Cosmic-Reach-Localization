@@ -164,5 +164,14 @@
   "multiplayerLanLabel": "Servidores en LAN",
   "fullscreenModeButton": "Modo de pantalla completa: ",
   "fullscreenExclusive": "Exclusiva",
-  "fullscreenBorderless": "Sin bordes"
+  "fullscreenBorderless": "Sin bordes",
+  "replaySpectatorName": "Grabación - espectador",
+  "worldSelectReplayPrefix": "[Grabación] ",
+  "worldDescriptionReplayGamemode": "Espectador (Grabación)",
+  "worldDescriptionReplayType": "Grabación ({0})",
+  "optionsCategoryGraphics": "Gráficos",
+  "optionsCategoryAudio": "Audio",
+  "optionsCategoryControls": "Controles",
+  "optionsCategoryGame": "Juego",
+  "multiplayerDeleteConfirm": "Eliminar"
 }

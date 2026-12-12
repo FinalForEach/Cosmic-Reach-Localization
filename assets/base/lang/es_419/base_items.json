@@ -62,10 +62,15 @@
     "base:cell_tundramel": "Célula de tundrélido",
     "base:syringe": "Jeringa",
     "base:blueprint": "Proyecto",
+    "base:layer_blueprint": "Proyecto de capas",
+    "base:layer_removal_blueprint": "Proyecto de eliminación de capas",
+    "base:area_blueprint": "Proyecto de área",
+    "base:area_removal_blueprint": "Proyecto de eliminación de área",
     "base:paper": "Papel",
     "base:spawn_disk_builder_drone": "Dron constructor",
     "base:spawn_disk_haunted_hand": "Disco de creación de mano",
     "base:spawn_disk_umbra_eye": "Disco de creación de ojo de Umbra",
     "base:eye_lens": "Cristalino",
-    "base:keycard": "Tarjeta de acceso"
+    "base:keycard": "Tarjeta de acceso",
+    "base:spawn_disk_hauler": "Disco de creación de transportador"
 }
