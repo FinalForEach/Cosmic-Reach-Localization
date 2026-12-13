@@ -113,18 +113,18 @@ Completion relative to `en_us` (566 keys).
 <!-- LEADERBOARD_END -->
 
 <!-- FONT_COVERAGE_START -->
-## Font Coverage (70.1%)
+## Font Coverage (70.3%)
 
-995 / 1420 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
+998 / 1420 unique characters covered. Languages with missing font sheets or missing/incomplete glyphs (empty or containing template blue):
 
 | Language | Code | Missing Sheets | Missing Characters | Sample |
 | :--- | :--- | ---: | ---: | :--- |
 | 한국어 | `ko_kr` | 39 | 358 | `가갈감강개거검것게겨격결경계고곡곧공과관괄광괭괴구국굳궁그글` … (+328 more) |
-| 日本語 | `ja_jp` | 0 | 43 | `撃替槽歩氷溶炎炭燃由硫秘粉粒粘結続線績缶肥自船花落装説護起近` … (+13 more) |
-| 简体中文 (中国大陆) | `zh_cn` | 0 | 26 | `摧播枪橡沥渲激炭煤皮砖素编聊肤胶路辉输连通量钟门附频` |
+| 日本語 | `ja_jp` | 0 | 42 | `撃替槽歩氷溶炎炭燃硫秘粉粒粘結続線績缶肥自船花落装説護起近追` … (+12 more) |
+| 简体中文 (中国大陆) | `zh_cn` | 0 | 24 | `摧播枪橡沥渲炭煤砖素编聊肤胶路辉输连通量钟门附频` |
 
 <details>
-<summary>Missing / incomplete font sheets (74 sheets)</summary>
+<summary>Missing / incomplete font sheets (71 sheets)</summary>
 
 | Font Sheet | Status | Languages | Characters |
 | :--- | :--- | :--- | :--- |
@@ -136,11 +136,8 @@ Completion relative to `en_us` (566 keys).
 | `cosmic-reach-font-6B00.png` | Missing glyphs | `ja_jp` | `歩` |
 | `cosmic-reach-font-6C00.png` | Missing glyphs | `ja_jp`, `zh_cn` | `氷沥` |
 | `cosmic-reach-font-6E00.png` | Missing glyphs | `ja_jp`, `zh_cn` | `渲溶` |
-| `cosmic-reach-font-6F00.png` | Missing glyphs | `zh_cn` | `激` |
 | `cosmic-reach-font-7000.png` | Missing glyphs | `ja_jp`, `zh_cn` | `炎炭` |
 | `cosmic-reach-font-7100.png` | Missing glyphs | `ja_jp`, `zh_cn` | `煤燃` |
-| `cosmic-reach-font-7500.png` | Missing glyphs | `ja_jp` | `由` |
-| `cosmic-reach-font-7600.png` | Missing glyphs | `zh_cn` | `皮` |
 | `cosmic-reach-font-7800.png` | Missing glyphs | `ja_jp`, `zh_cn` | `砖硫` |
 | `cosmic-reach-font-7900.png` | Missing glyphs | `ja_jp` | `秘` |
 | `cosmic-reach-font-7C00.png` | Missing glyphs | `ja_jp` | `粉粒粘` |
