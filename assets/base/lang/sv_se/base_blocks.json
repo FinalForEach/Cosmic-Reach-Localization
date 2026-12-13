@@ -221,5 +221,17 @@
     "base:flower_red_spider_lily::umbra": "Umbras Röda Spindellilja",
     "base:entangled_monolith": "Insnarad Monolit",
     "base:item_scanner": "Sakskannare",
-    "base:eye_sensor": "Ögonsensor"
+    "base:eye_sensor": "Ögonsensor",
+    "base:presser": "Pressare",
+    "base:cardboard_box": "Kartonglåda",
+    "base:planteater_flower": "Växtätare-blomma",
+    "base:conveyor_belt": "Löpande Band",
+    "hazard::caution": "Varningsränder",
+    "hazard::defective": "Trasighetsränder",
+    "hazard::operational": "Operativitetsränder",
+    "hazard::protection": "Skyddsränder",
+    "hazard::radiation": "Strålningsränder",
+    "hazard::safety": "Trygghetsränder",
+    "base:door_iron": "Järndörr",
+    "base:ladder_aluminium": "Aluminiumstege"
 }
