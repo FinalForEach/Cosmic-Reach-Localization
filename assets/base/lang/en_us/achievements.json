@@ -17,6 +17,8 @@
     "achievement_desc_base:light_show": "Recolor a laser gun in a workbench.",
     "achievement_base:eye_see_you": "Eye See You",
     "achievement_desc_base:eye_see_you": "Stare directly at an Umbra Eye.",
+    "achievement_base:ho_ho_ohm": "Ho Ho Ohm",
+    "achievement_desc_base:ho_ho_ohm": "Electrocute a mob with Christmas lights.",
     "achievementUnlocked": "Unlocked",
     "achievementLocked": "Locked",
     "achievementRequires": "Requires"
