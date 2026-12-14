@@ -161,5 +161,14 @@
 	"fullscreenBorderless": "Sem Bordas",
 	"Lux_Sky": "Céu Luminoso",
 	"zone_base:lux": "Luminoso",
-	"cloudsButton": "Nuvens: "
+	"cloudsButton": "Nuvens: ",
+	"replaySpectatorName": "Espectador em Replay",
+	"worldSelectReplayPrefix": "[Replay] ",
+	"worldDescriptionReplayGamemode": "Espectador (Replay)",
+	"worldDescriptionReplayType": "Replay ({0})",
+	"optionsCategoryGraphics": "Gráficos",
+	"optionsCategoryAudio": "Audio",
+	"optionsCategoryControls": "Controles",
+	"optionsCategoryGame": "Jogo",
+	"multiplayerDeleteConfirm": "Deletar"
 }

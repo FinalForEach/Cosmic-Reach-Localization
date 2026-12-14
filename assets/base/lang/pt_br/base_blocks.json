@@ -233,5 +233,12 @@
 	"base:flower_red_spider_lily::umbra": "Lírio-da-Aranha-Vermelha Umbral",
 	"base:entangled_monolith": "Monólito Entrelaçado",
 	"base:item_scanner": "Scanner de Itens",
-	"base:eye_sensor": "Sensor Ocular"
+	"base:eye_sensor": "Sensor Ocular",
+	"base:copper_panel": "Bloco de Cobre",
+	"base:ore_malachite": "Minério de Malaquita",
+	"base:door_copper": "Porta de Cobra",
+	"base:ladder_copper": "Escada de Cobre",
+	"base:copper_handrail": "Corrimão de Cobre",
+	"base:copper_walkway": "Passarela de Cobre",
+	"base:table_pedestal_copper": "Mesa Pedestal de Cobre"
 }
