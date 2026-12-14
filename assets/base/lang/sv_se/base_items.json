@@ -69,7 +69,7 @@
     "base:layer_removal_blueprint": "Lagerborttagningsritning",
     "base:area_blueprint": "Arearitning",
     "base:area_removal_blueprint": "Areaborttagningsritning",
-    "base:spawn_disk_hauler": "Kånkare - Spawn Disk"
+    "base:spawn_disk_hauler": "Kånkare - Spawn Disk",
     "base:wood_chips": "Träflisor",
     "base:wood_pulp": "Trämassa",
     "base:cardboard_sheet": "Kartongskiva"
