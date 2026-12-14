@@ -12,7 +12,7 @@
     "spaceshipTravelButton": "Reis til {0}",
     "beamUpButton": "Teleportér til romskip",
     "inventoryBlueprints": "Planteikningar",
-    "blueprintTabTitle": "Aktiv planteikning",
+    "blueprintTabTitle": "Aktive planteikningar",
     "blueprintEntryTitle": "Planteikning #{0} (X: {1}, Y: {2}, Z: {3})",
     "blueprintNoActive": "Ingen aktiv konstruksjon frå planteikning",
     "blueprintProgress": "{0} / {1} blokkar ({2}%)",
