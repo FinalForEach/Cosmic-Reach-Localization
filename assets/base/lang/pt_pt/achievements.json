@@ -17,6 +17,8 @@
     "achievement_desc_base:light_show": "Recolore uma arma lazer numa mesa de trabalho.",
     "achievement_base:eye_see_you": "Eu Olho-te",
     "achievement_desc_base:eye_see_you": "Fite diretamente um Olho Umbral",
+    "achievement_base:ho_ho_ohm": "Ho Ho Ohm",
+    "achievement_desc_base:ho_ho_ohm": "Eletrocuta um mob com Luzes de Natal.",
     "achievementUnlocked": "Desbloqueada",
     "achievementLocked": "Bloqueada",
     "achievementRequires": "Requer"
