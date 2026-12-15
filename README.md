@@ -68,12 +68,12 @@ Completion relative to `en_us` (580 keys).
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 580 / 580 |
 | 🥇 | Polski | `pl_pl` | `██████████` 100.0% | 580 / 580 |
 | 🥇 | Português | `pt_pt` | `██████████` 100.0% | 580 / 580 |
-| 🥈 | Norsk bokmål | `nb_no` | `██████████` 97.6% | 566 / 580 |
-| 🥈 | Norsk nynorsk | `nn_no` | `██████████` 97.6% | 566 / 580 |
-| 🥉 | Español (América Latina) | `es_419` | `██████████` 97.4% | 565 / 580 |
-| 4 | Svenska (Sverige) | `sv_se` | `██████████` 96.6% | 560 / 580 |
-| 5 | Français (Canada) | `fr_ca` | `█████████░` 93.8% | 544 / 580 |
-| 6 | Português (Brasil) | `pt_br` | `█████████░` 92.9% | 539 / 580 |
+| 🥈 | Português (Brasil) | `pt_br` | `██████████` 99.1% | 575 / 580 |
+| 🥉 | Norsk bokmål | `nb_no` | `██████████` 97.6% | 566 / 580 |
+| 🥉 | Norsk nynorsk | `nn_no` | `██████████` 97.6% | 566 / 580 |
+| 4 | Español (América Latina) | `es_419` | `██████████` 97.4% | 565 / 580 |
+| 5 | Svenska (Sverige) | `sv_se` | `██████████` 96.6% | 560 / 580 |
+| 6 | Français (Canada) | `fr_ca` | `█████████░` 93.8% | 544 / 580 |
 | 7 | Deutsch | `de_de` | `█████████░` 89.0% | 516 / 580 |
 | 7 | Русский | `ru_ru` | `█████████░` 89.0% | 516 / 580 |
 | 8 | Español (España) | `es_es` | `████████░░` 78.4% | 455 / 580 |
