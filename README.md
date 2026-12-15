@@ -66,9 +66,9 @@ Completion relative to `en_us` (580 keys).
 | Rank | Language | Code | Progress | Keys |
 | :---: | :--- | :--- | :--- | ---: |
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 580 / 580 |
+| 🥇 | Polski | `pl_pl` | `██████████` 100.0% | 580 / 580 |
 | 🥈 | Norsk bokmål | `nb_no` | `██████████` 97.6% | 566 / 580 |
 | 🥈 | Norsk nynorsk | `nn_no` | `██████████` 97.6% | 566 / 580 |
-| 🥈 | Polski | `pl_pl` | `██████████` 97.6% | 566 / 580 |
 | 🥈 | Português | `pt_pt` | `██████████` 97.6% | 566 / 580 |
 | 🥉 | Español (América Latina) | `es_419` | `██████████` 97.4% | 565 / 580 |
 | 4 | Svenska (Sverige) | `sv_se` | `██████████` 96.6% | 560 / 580 |
