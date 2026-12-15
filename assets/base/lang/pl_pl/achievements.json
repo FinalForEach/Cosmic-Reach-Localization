@@ -21,5 +21,7 @@
     "achievement_base:light_show": "Pokaz świateł",
         "achievement_desc_base:light_show": "Zabarw laser miotacza w stole warsztatowym.",
     "achievement_base:eye_see_you": "Widzę Cię",
-        "achievement_desc_base:eye_see_you": "Wpatrz się bezpośrednio w Oko Umbry"
+        "achievement_desc_base:eye_see_you": "Wpatrz się bezpośrednio w Oko Umbry",
+    "achievement_base:ho_ho_ohm": "Ho, Ho, Om!",
+        "achievement_desc_base:ho_ho_ohm": "Poraź prądem moba za pomocą lampek świątecznych."
 }
