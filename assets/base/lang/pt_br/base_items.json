@@ -67,5 +67,15 @@
 	"base:spawn_disk_haunted_hand": "Disco Invocador de Mão Assombrada",
 	"base:spawn_disk_umbra_eye": "Disco Invocador de Olho Umbral",
 	"base:eye_lens": "Lente Ocular",
-	"base:keycard": "Cartão de Acesso"
+	"base:keycard": "Cartão de Acesso",
+    "base:layer_blueprint": "Cópia Heliográfica de Camada",
+    "base:layer_removal_blueprint": "Removedor de Cópia Heliográfica de Camada",
+    "base:area_blueprint": "Cópia Heliográfica de Área",
+    "base:area_removal_blueprint": "Removedor de Cópia Heliográfica de Área",
+	"base:spawn_disk_hauler": "Disco Invocador de Transportador",
+	"base:ingot_copper": "Barra de Cobre",
+	"base:copper_wire": "Fio de Cobre",
+	"base:insulated_wire": "Fio Isolado",
+	"base:christmas_lights": "Pisca-Pisca de Natal",
+	"base:dust_copper": "Pó de Cobre"
 }
