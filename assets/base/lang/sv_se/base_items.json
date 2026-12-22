@@ -72,5 +72,10 @@
     "base:spawn_disk_hauler": "Kånkare - Spawn Disk",
     "base:wood_chips": "Träflisor",
     "base:wood_pulp": "Trämassa",
-    "base:cardboard_sheet": "Kartongskiva"
+    "base:cardboard_sheet": "Kartongskiva",
+    "base:ingot_copper": "Koppartacka",
+    "base:copper_wire": "Koppartråd",
+    "base:insulated_wire": "Insulerad Tråd",
+    "base:christmas_lights": "Juleljus",
+    "base:dust_copper": "Koppardamm"
 }
