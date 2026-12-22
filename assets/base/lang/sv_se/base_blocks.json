@@ -233,5 +233,12 @@
     "hazard::radiation": "Strålningsränder",
     "hazard::safety": "Trygghetsränder",
     "base:door_iron": "Järndörr",
-    "base:ladder_aluminium": "Aluminiumstege"
+    "base:ladder_aluminium": "Aluminiumstege",
+    "base:copper_panel": "Kopparblock",
+    "base:ore_malachite": "Malakitmalm",
+    "base:door_copper": "Koppardörr",
+    "base:ladder_copper": "Kopparstege",
+    "base:copper_handrail": "Kopparhandräcke",
+    "base:copper_walkway": "Koppargång",
+    "base:table_pedestal_copper": "Kopparpiedestalbord"
 }
