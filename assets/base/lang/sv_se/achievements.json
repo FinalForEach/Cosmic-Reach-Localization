@@ -19,5 +19,7 @@
     "achievement_base:light_show": "Ljusshow",
     "achievement_desc_base:light_show": "Färga om ett lasergäver i en arbetsbänk.",
     "achievement_base:eye_see_you": "Blottad För Ögat",
-    "achievement_desc_base:eye_see_you": "Stirra direkt på ett Umbra-öga."
+    "achievement_desc_base:eye_see_you": "Stirra direkt på ett Umbra-öga.",
+    "achievement_base:ho_ho_ohm": "Ho Ho Ohm",
+    "achievement_desc_base:ho_ho_ohm": "Elshocka en mob med Juleljus."
 }
