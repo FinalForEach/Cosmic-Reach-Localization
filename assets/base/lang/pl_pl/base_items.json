@@ -9,7 +9,7 @@
     "base:spawn_disk_tundramel": "Dysk startowy tundramela",
     "base:spawn_disk_haunted_hand": "Dysk startowy upiornej dłoni",
     "base:spawn_disk_umbra_eye": "Dysk startowy oka Umbry",
-    "base:spawn_disk_hauler": "Dysk startowy transpoetera",
+    "base:spawn_disk_hauler": "Dysk startowy transportera",
 
     "base:stick": "Patyk",
     "base:ingot_aluminium": "Sztabka aluminium",
@@ -27,6 +27,7 @@
     "base:copper_wire": "Miedziany przewód",
     "base:insulated_wire": "Izolowany przewód",
     "base:christmas_lights": "Lampki świąteczne",
+    "base:rope": "Lina",
     "base:latex": "Lateks",
     "base:rubber_ball": "Guma",
     "base:naphtha": "Nafta",

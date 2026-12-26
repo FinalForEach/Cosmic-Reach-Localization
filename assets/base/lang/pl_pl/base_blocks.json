@@ -235,7 +235,12 @@
         "base:splitter_belt": "Taśma rozdzielająca",
     "base:chute": "Zsyp",
     "base:item_scanner": "Skaner przedmiotów",
-    "base:eye_sensor": "Czujnik oka",
+    "base:eye_sensor": "Wykrywacz wzroku",
+    "base:hauler_controller": "Stacja sterowania transporterem",
+    
+    "base:launch_pad": "Platforma startowa",
+        "base:thruster": "Silnik manewrujący",
+        "base:steering_wheel": "Koło sterowe",
     
     "base:magnet": "Magnes",
     "base:phase_glass": "Przenikalne szkło",
