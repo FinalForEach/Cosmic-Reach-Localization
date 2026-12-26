@@ -3,7 +3,7 @@
 * DAHASAG
 * ImpSteve
 * Y0UR-U5ERNAME
-* EXgaming
+* ExGaming - https://github.com/ExGaming20
 * XiLeF2211
 * Spicylemon2623
 * Penpen
@@ -176,7 +176,7 @@
 
 == Greek Localization ==
 * Kunutza
-* EXgaming
+* ExGaming
 
 == Esperanto Localization ==
 * Wilbur Williams (GitHub: ThisCatLikesCrypto)
