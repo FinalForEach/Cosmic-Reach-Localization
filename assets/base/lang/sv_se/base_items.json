@@ -77,5 +77,6 @@
     "base:copper_wire": "Koppartråd",
     "base:insulated_wire": "Insulerad Tråd",
     "base:christmas_lights": "Juleljus",
-    "base:dust_copper": "Koppardamm"
+    "base:dust_copper": "Koppardamm",
+    "base:rope": "Rep"
 }
