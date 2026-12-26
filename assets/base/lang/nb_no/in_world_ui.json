@@ -18,7 +18,7 @@
     "blueprintProgress": "{0} / {1} blokker ({2}%)",
     "blueprintHide": "Gjem",
     "blueprintShow": "Vis",
-    "blueprintPause": "pause",
+    "blueprintPause": "Pause",
     "blueprintResume": "Fortsett",
     "blueprintCancel": "Avbryt",
     "itemScannerModeInteraction": "Modus: samhandling",
@@ -32,5 +32,10 @@
     "itemHologramRotationSpeed": "Rotasjonshastighet",
     "itemHologramSpeedFormat": "Hastighet: %.1fx",
     "itemHologramColorModeMonochrome": "Fargemodus: Monokromt",
-    "itemHologramColorModeFullColor": "Fargemodus: Normale farger"
+    "itemHologramColorModeFullColor": "Fargemodus: Normale farger",
+
+    "replayBlueprintVisibilityOff": "Synlighet av plantegning: av",
+    "replayBlueprintVisibilitySelection": "Synlighet av plantegning: bare valgt",
+    "replayBlueprintVisibilityPlaced": "Synlighet av plantegning: bare plasserte",
+    "replayBlueprintVisibilityAll": "Synlighet av plantegning: alle"
 }
