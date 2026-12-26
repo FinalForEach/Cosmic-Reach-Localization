@@ -32,5 +32,9 @@
 	"itemHologramRotationSpeed": "Velocidade de Rotação",
 	"itemHologramSpeedFormat": "Velocidade: %.1fx",
 	"itemHologramColorModeMonochrome": "Coloração: Monocromo",
-	"itemHologramColorModeFullColor": "Coloração: Colorido"
+	"itemHologramColorModeFullColor": "Coloração: Colorido",
+	"replayBlueprintVisibilityOff": "Visibilidade da Planta: Desligado",
+	"replayBlueprintVisibilitySelection": "Visibilidade da Planta: Apenas Selecionado",
+	"replayBlueprintVisibilityPlaced": "Visibilidade da Planta: Apenas Posicionado",
+	"replayBlueprintVisibilityAll": "Visibilidade da planta: Tudo"
 }
