@@ -77,5 +77,7 @@
     "base:spawn_disk_umbra_eye": "Fremkallingsdiskett for umbra-øye",
     "base:eye_lens": "Øyelinse",
     "base:keycard": "Nøkkelkort",
-    "base:spawn_disk_hauler": "Fremkallingsdiskett for robotbille"
+    "base:spawn_disk_hauler": "Fremkallingsdiskett for maurlaster",
+
+    "base:rope": "Tau"
 }
