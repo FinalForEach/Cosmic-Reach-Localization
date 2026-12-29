@@ -77,5 +77,6 @@
 	"base:copper_wire": "Fio de Cobre",
 	"base:insulated_wire": "Fio Isolado",
 	"base:christmas_lights": "Pisca-Pisca de Natal",
-	"base:dust_copper": "Pó de Cobre"
+	"base:dust_copper": "Pó de Cobre",
+	"base:rope": "Corda"
 }
