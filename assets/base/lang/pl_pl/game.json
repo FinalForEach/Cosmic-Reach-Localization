@@ -61,10 +61,13 @@
         "worldSelectPlayWorld": "Graj",
         "worldSelectSaveChanges": "Zapisz zmiany",
         
+    "worldSelectReplayPrefix": "[Powtórka] ",
         "replaySpectatorName": "Nagrany widz",
         "worldDescriptionReplayGamemode": "Widz (nagranie)",
         "worldDescriptionReplayType": "Powtórka ({0})",
-        "worldSelectReplayPrefix": "[Powtórka] ",
+        "replayDescriptionSingleplayerWorld": "Nagranie ze świata: {0}",
+        "replayDescriptionMultiplayer": "Nagranie z trybu wieloosobowego",
+    
     "multiplayerJoinButton": "Dołącz",
         "multiplayerBadDisconnect": "Rozłączono! Powód:",
     "multiplayerAddServer": "Dodaj serwer",
