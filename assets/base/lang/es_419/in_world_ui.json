@@ -32,5 +32,10 @@
     "itemHologramRotationSpeed": "Velocidad de rotación",
     "itemHologramSpeedFormat": "Velocidad: %.1fx",
     "itemHologramColorModeMonochrome": "Modo de color: Monocromático",
-    "itemHologramColorModeFullColor": "Modo de color: A todo color"
+    "itemHologramColorModeFullColor": "Modo de color: A todo color",
+    "replayBlueprintVisibilityOff": "Visibilidad del proyecto: Desactivada",
+    "replayBlueprintVisibilitySelection": "Visibilidad del proyecto: Solo selección",
+    "replayBlueprintVisibilityPlaced": "Visibilidad del proyecto: Solo colocados",
+    "replayBlueprintVisibilityAll": "Visibilidad del proyecto: Todos"
+
 }
