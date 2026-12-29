@@ -77,5 +77,6 @@
     "base:spawn_disk_umbra_eye": "Disco de Geração de Olho Umbral",
     "base:eye_lens": "Lente Ocular",
     "base:keycard": "Cartão de Acesso",
-    "base:spawn_disk_hauler": "Disco de Geração de Transportador"
+    "base:spawn_disk_hauler": "Disco de Geração de Transportador",
+	"base:rope": "Corda"
 }
