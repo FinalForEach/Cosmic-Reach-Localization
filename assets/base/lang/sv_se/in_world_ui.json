@@ -32,5 +32,9 @@
     "itemHologramRotationSpeed": "Rotationshastighet",
     "itemHologramSpeedFormat": "Hastighet: %.1fx",
     "itemHologramColorModeMonochrome": "Färgläge: Monokrom",
-    "itemHologramColorModeFullColor": "Färgläge: Full Färg"
+    "itemHologramColorModeFullColor": "Färgläge: Full Färg",
+    "replayBlueprintVisibilityOff": "Ritningars Synlighet: Av",
+    "replayBlueprintVisibilitySelection": "Ritningars Synlighet: Endast Valda",
+    "replayBlueprintVisibilityPlaced": "Ritningars Synlighet: Endast Placerade",
+    "replayBlueprintVisibilityAll": "Ritningars Synlighet: Alla"
 }
