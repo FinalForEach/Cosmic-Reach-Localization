@@ -77,5 +77,6 @@
     "base:spawn_disk_umbra_eye": "Disco de creación de ojo de Umbra",
     "base:eye_lens": "Cristalino",
     "base:keycard": "Tarjeta de acceso",
-    "base:spawn_disk_hauler": "Disco de creación de transportador"
+    "base:spawn_disk_hauler": "Disco de creación de transportador",
+    "base:rope": "Soga"
 }
