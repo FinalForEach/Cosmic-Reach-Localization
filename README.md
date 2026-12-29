@@ -66,12 +66,12 @@ Completion relative to `en_us` (653 keys).
 | Rank | Language | Code | Progress | Keys |
 | :---: | :--- | :--- | :--- | ---: |
 | 🥇 | English (United States) | `en_us` | `██████████` 100.0% | 653 / 653 |
-| 🥈 | Norsk bokmål | `nb_no` | `█████████░` 88.8% | 580 / 653 |
-| 🥈 | Norsk nynorsk | `nn_no` | `█████████░` 88.8% | 580 / 653 |
-| 🥈 | Polski | `pl_pl` | `█████████░` 88.8% | 580 / 653 |
-| 🥈 | Português | `pt_pt` | `█████████░` 88.8% | 580 / 653 |
-| 🥉 | Español (América Latina) | `es_419` | `█████████░` 88.7% | 579 / 653 |
-| 4 | Português (Brasil) | `pt_br` | `█████████░` 88.1% | 575 / 653 |
+| 🥈 | Português (Brasil) | `pt_br` | `██████████` 96.0% | 627 / 653 |
+| 🥉 | Norsk bokmål | `nb_no` | `█████████░` 88.8% | 580 / 653 |
+| 🥉 | Norsk nynorsk | `nn_no` | `█████████░` 88.8% | 580 / 653 |
+| 🥉 | Polski | `pl_pl` | `█████████░` 88.8% | 580 / 653 |
+| 🥉 | Português | `pt_pt` | `█████████░` 88.8% | 580 / 653 |
+| 4 | Español (América Latina) | `es_419` | `█████████░` 88.7% | 579 / 653 |
 | 5 | Svenska (Sverige) | `sv_se` | `█████████░` 87.9% | 574 / 653 |
 | 6 | Français (Canada) | `fr_ca` | `████████░░` 83.3% | 544 / 653 |
 | 7 | Deutsch | `de_de` | `████████░░` 79.0% | 516 / 653 |
