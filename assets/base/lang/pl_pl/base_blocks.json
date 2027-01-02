@@ -233,10 +233,13 @@
     "base:presser": "Prasa",
     "base:conveyor_belt": "Taśma produkcyjna",
         "base:splitter_belt": "Taśma rozdzielająca",
+        "base:3splitter_belt": "Taśma rozdzielająca trójdrożna",
     "base:chute": "Zsyp",
     "base:item_scanner": "Skaner przedmiotów",
     "base:eye_sensor": "Wykrywacz wzroku",
+    
     "base:hauler_controller": "Stacja sterowania transporterem",
+    "base:constructor_drone_controller": "Stacja sterowania dronem konstrukcyjnym",
     
     "base:launch_pad": "Platforma startowa",
         "base:thruster": "Silnik manewrujący",
