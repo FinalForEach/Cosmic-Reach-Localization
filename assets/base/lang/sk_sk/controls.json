@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Dopredu",
+  "Backward": "Dozadu",
+  "Left": "Doľava",
+  "Right": "Doprava",
+  "Jump": "Vyskočiť",
+  "Crouch": "Zakrádať sa",
+  "Sprint": "Behať",
+  "Prone": "Plaziť sa",
+  "Inventory": "Inventár",
+  "Drop_Item": "Odhodiť predmet",
+  "Hide_UI": "Skryť UI",
+  "Screenshot": "Snímka obrazovky",
+  "Debug_Info": "Debug Informácie",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Obnoviť Tieňovače",
+  "Fullscreen": "Celá obrazovka",
+  "Controller": "Ovládač",
+  "Controllers": "Ovládače",
+  "Controller_info": " detekované!\nPodpora ovládača je momentálne nekompletná,\na bude vylepšená v neskorších verziách."
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Напред",
+  "Backward": "Назад",
+  "Left": "Лево",
+  "Right": "Десно",
+  "Jump": "Скок",
+  "Crouch": "Чучање",
+  "Sprint": "Трчање",
+  "Prone": "Лежање",
+  "Inventory": "Инвентар",
+  "Drop_Item": "Баци изабрани предмет",
+  "Hide_UI": "Сакриј интерфејс",
+  "Screenshot": "Усликај",
+  "Debug_Info": "Дебаг информације",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Поново учитај Shader-e",
+  "Fullscreen": "Цео екран",
+  "Controller": "Контролер",
+  "Controllers": "Контролери",
+  "Controller_info": " пронађен!\nКонтролери тренутно нису у потпуности подржани,\nи биће дорађени у следећим верзијама."
+}

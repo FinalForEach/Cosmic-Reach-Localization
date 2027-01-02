@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Uz priekšu",
+  "Backward": "Uz atpakaļu",
+  "Left": "Pa kreisi",
+  "Right": "Pa labi",
+  "Jump": "Palēkties",
+  "Crouch": "Pietupties",
+  "Sprint": "Skriet",
+  "Prone": "Gulties",
+  "Inventory": "Soma",
+  "Drop_Item": "Nomest priekšmetu",
+  "Hide_UI": "Paslēpt lietotāja interfeisu",
+  "Screenshot": "Ekrānšāviņš",
+  "Debug_Info": "Atkļūdošanas informācija",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Pārlādēt ēnotājus (Shaders)",
+  "Fullscreen": "Pilnekrāna režīms",
+  "Controller": "Kontrolieris",
+  "Controllers": "Kontrolieri",
+  "Controller_info": " atrasts!\nKontrolieru atbalsts nav pilnvērtīgs,\nun tiks uzlabots nākamojos jauninājumos."
+}

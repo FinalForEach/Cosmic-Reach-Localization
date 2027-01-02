@@ -1,9 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/game.schema.json",
-  "metadata":
-  {
+  "metadata": {
     "name": "Nederlands (België)",
-    "fallbacks": ["nl_nl"]
+    "fallbacks": [
+      "nl_nl"
+    ]
   },
   "startButton": "Start",
   "loadButton": "Open Opslagmap",
@@ -34,22 +35,6 @@
   "Orange_Sky": "Oranje Lucht",
   "Pitch_Dark": "Pikzwart",
   "Overcast": "Bewolkt",
-  "Forward": "Vooruit",
-  "Backward": "Achteruit",
-  "Left": "Links",
-  "Right": "Rechts",
-  "Jump": "Springen",
-  "Crouch": "Bukken",
-  "Sprint": "Sprinten",
-  "Prone": "Liggen",
-  "Inventory": "Inventaris",
-  "Drop_Item": "Item Laten Vallen",
-  "Hide_UI": "Verberg UI",
-  "Screenshot": "Schermafbeelding",
-  "Debug_Info": "Debug Info",
-  "No_Clip": "Vliegmodus",
-  "Reload_Shaders": "Herlaad Shaders",
-  "Fullscreen": "Volledig Scherm",
   "Create_New_World": "Maak Nieuwe Wereld",
   "worldNameButton": "Wereldnaam: ",
   "defaultWorldName": "Nieuwe Wereld",
@@ -63,9 +48,6 @@
   "YT_Channel": "Bekijk de devlogs op youtube.com/@finalforeach",
   "Game_version_prealpha": "Cosmic Reach Versie Pre-alpha-",
   "MAC_warning": "WAARSCHUWING: Mac-apparaten worden nog niet ondersteund. Het spel zal waarschijnlijk niet werken.",
-  "Controller": "Controller",
-  "Controllers": "Controllers",
-  "Controller_info": " gedetecteerd!\nControllerondersteuning is op het moment onvolledig,\nen zal in komende updates verbeterd worden.",
   "on_state": "Aan",
   "off_state": "Uit",
   "World_name": "Wereld-",

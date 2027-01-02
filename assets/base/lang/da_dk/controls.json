@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Gå Fremad",
+  "Backward": "Gå Baglæns",
+  "Left": "Gå til Venstre",
+  "Right": "Gå til Højre",
+  "Jump": "Hop",
+  "Crouch": "Snig",
+  "Sprint": "Løb",
+  "Prone": "Kravl",
+  "Inventory": "Åben/luk Tasken",
+  "Drop_Item": "Kast Genstand",
+  "Hide_UI": "Gem UI",
+  "Screenshot": "Skærmbillede",
+  "Debug_Info": "Debug Information",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Genindlæs Shaders",
+  "Fullscreen": "Fuldskærm",
+  "Controller": "Controller",
+  "Controllers": "Controllerere",
+  "Controller_info": " fundet!\nController support are ikke fuldt understøttet endnu,\ncontrollerunderstøttelse vil blive forbedret i senere opdateringer."
+}

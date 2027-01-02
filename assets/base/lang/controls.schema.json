@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/controls.schema.json",
+  "title": "Cosmic Reach language (controls.json)",
+  "description": "FinalForEach's Cosmic Reach game localization language schema for controls.json",
+  "additionalProperties": false,
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "Forward": {
+      "type": "string"
+    },
+    "Backward": {
+      "type": "string"
+    },
+    "Left": {
+      "type": "string"
+    },
+    "Right": {
+      "type": "string"
+    },
+    "Jump": {
+      "type": "string"
+    },
+    "Crouch": {
+      "type": "string"
+    },
+    "Sprint": {
+      "type": "string"
+    },
+    "Prone": {
+      "type": "string"
+    },
+    "Inventory": {
+      "type": "string"
+    },
+    "Cycle_Item_Type": {
+      "type": "string"
+    },
+    "Drop_Item": {
+      "type": "string"
+    },
+    "Hide_UI": {
+      "type": "string"
+    },
+    "Screenshot": {
+      "type": "string"
+    },
+    "Debug_Info": {
+      "type": "string"
+    },
+    "Attack_Break": {
+      "type": "string"
+    },
+    "Pick_Block": {
+      "type": "string"
+    },
+    "Use_Place": {
+      "type": "string"
+    },
+    "Open_Chat": {
+      "type": "string"
+    },
+    "Push_To_Talk": {
+      "type": "string"
+    },
+    "Toggle_Mute": {
+      "type": "string"
+    },
+    "No_Clip": {
+      "type": "string"
+    },
+    "Change_Perspective": {
+      "type": "string"
+    },
+    "Reload_Shaders": {
+      "type": "string"
+    },
+    "Fullscreen": {
+      "type": "string"
+    },
+    "mouseLeftButton": {
+      "type": "string"
+    },
+    "mouseMiddleButton": {
+      "type": "string"
+    },
+    "mouseRightButton": {
+      "type": "string"
+    },
+    "mouseBackButton": {
+      "type": "string"
+    },
+    "mouseForwardButton": {
+      "type": "string"
+    },
+    "Controller": {
+      "type": "string"
+    },
+    "Controllers": {
+      "type": "string"
+    },
+    "Controller_info": {
+      "type": "string"
+    }
+  },
+  "minProperties": 33
+}

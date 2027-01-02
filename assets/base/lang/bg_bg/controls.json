@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Напред",
+  "Backward": "Назад",
+  "Left": "Наляво",
+  "Right": "Надясно",
+  "Jump": "Скок",
+  "Crouch": "Клякане",
+  "Sprint": "Тичане",
+  "Prone": "Навеждане",
+  "Inventory": "Инвентар",
+  "Drop_Item": "Хвърли предмет",
+  "Hide_UI": "Скрий интерфейс",
+  "Screenshot": "Снимка на екрана",
+  "Debug_Info": "Инфо за разработчика",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Презареди ",
+  "Fullscreen": "Цял екран",
+  "Controller": "Контролер",
+  "Controllers": "Контролери",
+  "Controller_info": " засечен!\nНе е завършена все още поддръжката за контролери\nи ще бъде довършена в следващи обновления."
+}

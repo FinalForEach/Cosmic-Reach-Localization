@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Avanti",
+  "Backward": "Narré",
+  "Left": "Destra",
+  "Right": "Manca",
+  "Jump": "Sata",
+  "Crouch": "Calati",
+  "Sprint": "Curri",
+  "Prone": "Stinnicchiati",
+  "Inventory": "Invetario",
+  "Drop_Item": "Etta nterra li cosi",
+  "Hide_UI": "Ammuccia UI",
+  "Screenshot": "Screenshot",
+  "Debug_Info": "Debug Info",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Ricarrica Shaders",
+  "Fullscreen": "Scermu ntero",
+  "Controller": "Controller",
+  "Controllers": "Controllers",
+  "Controller_info": "Rilevatu!\nLu supportu ncamoraun c'è,\ne verrà misu ne li aggiurnamenti futuri."
+}

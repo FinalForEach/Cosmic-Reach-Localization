@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Vooruit",
+  "Backward": "Achteruit",
+  "Left": "Links",
+  "Right": "Rechts",
+  "Jump": "Springen",
+  "Crouch": "Bukken",
+  "Sprint": "Sprinten",
+  "Prone": "Liggen",
+  "Inventory": "Inventaris",
+  "Drop_Item": "Item Laten Vallen",
+  "Hide_UI": "Verberg UI",
+  "Screenshot": "Schermafbeelding",
+  "Debug_Info": "Debug Info",
+  "No_Clip": "Vliegmodus",
+  "Reload_Shaders": "Herlaad Shaders",
+  "Fullscreen": "Volledig Scherm",
+  "Controller": "Controller",
+  "Controllers": "Controllers",
+  "Controller_info": " gedetecteerd!\nControllerondersteuning is op het moment onvolledig,\nen zal in komende updates verbeterd worden."
+}

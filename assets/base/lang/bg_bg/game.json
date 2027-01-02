@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/game.schema.json",
-  "metadata":
-  {
+  "metadata": {
     "name": "Български"
   },
   "startButton": "Начало",
@@ -33,22 +32,6 @@
   "Orange_Sky": "Оранжево небе",
   "Pitch_Dark": "Пълен мрак",
   "Overcast": "Облачно",
-  "Forward": "Напред",
-  "Backward": "Назад",
-  "Left": "Наляво",
-  "Right": "Надясно",
-  "Jump": "Скок",
-  "Crouch": "Клякане",
-  "Sprint": "Тичане",
-  "Prone": "Навеждане",
-  "Inventory": "Инвентар",
-  "Drop_Item": "Хвърли предмет",
-  "Hide_UI": "Скрий интерфейс",
-  "Screenshot": "Снимка на екрана",
-  "Debug_Info": "Инфо за разработчика",
-  "No_Clip": "No-Clip",
-  "Reload_Shaders": "Презареди ",
-  "Fullscreen": "Цял екран",
   "Create_New_World": "Създай нов свят",
   "worldNameButton": "Име на свят: ",
   "defaultWorldName": "Нов свят",
@@ -61,9 +44,6 @@
   "YT_Channel": "Гледайте хрониките на разработчика в youtube.com/@finalforeach",
   "Game_version_prealpha": "Cosmic Reach версия Pre-alpha-",
   "MAC_warning": "ВНИМАНИЕ: Mac не се поддържа понастоящем. Играта вероятно няма да сработи.",
-  "Controller": "Контролер",
-  "Controllers": "Контролери",
-  "Controller_info": " засечен!\nНе е завършена все още поддръжката за контролери\nи ще бъде довършена в следващи обновления.",
   "on_state": "Вкл.",
   "off_state": "Изкл.",
   "World_name": "World-",

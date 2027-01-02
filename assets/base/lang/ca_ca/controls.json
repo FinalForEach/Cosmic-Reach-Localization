@@ -1,0 +1,22 @@
+{
+  "$schema": "../controls.schema.json",
+  "Forward": "Endavant",
+  "Backward": "Enrere",
+  "Left": "Esquerra",
+  "Right": "Dreta",
+  "Jump": "Saltar",
+  "Crouch": "Agatxar-se",
+  "Sprint": "Córrer",
+  "Prone": "Tombar-se",
+  "Inventory": "Inventari",
+  "Drop_Item": "Tirar l'Objecte",
+  "Hide_UI": "Amagar la IU",
+  "Screenshot": "Captura de Pantalla",
+  "Debug_Info": "Informació de Depuració",
+  "No_Clip": "No-Clip",
+  "Reload_Shaders": "Recarregar Shaders",
+  "Fullscreen": "Pantalla Completa",
+  "Controller": "Controlador",
+  "Controllers": "Controladors",
+  "Controller_info": " detectat!\nEl suport del controlador està incomplet ara,\n i s'incrementarà en actualitzacions posteriors."
+}

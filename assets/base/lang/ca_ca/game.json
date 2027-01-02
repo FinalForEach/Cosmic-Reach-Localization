@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/game.schema.json",
-  "metadata":
-  {
+  "metadata": {
     "name": "Català"
   },
   "startButton": "Jugar",
@@ -33,22 +32,6 @@
   "Orange_Sky": "Cel Taronja",
   "Pitch_Dark": "Foscor absoluta",
   "Overcast": "Ennuvolat",
-  "Forward": "Endavant",
-  "Backward": "Enrere",
-  "Left": "Esquerra",
-  "Right": "Dreta",
-  "Jump": "Saltar",
-  "Crouch": "Agatxar-se",
-  "Sprint": "Córrer",
-  "Prone": "Tombar-se",
-  "Inventory": "Inventari",
-  "Drop_Item": "Tirar l'Objecte",
-  "Hide_UI": "Amagar la IU",
-  "Screenshot": "Captura de Pantalla",
-  "Debug_Info": "Informació de Depuració",
-  "No_Clip": "No-Clip",
-  "Reload_Shaders": "Recarregar Shaders",
-  "Fullscreen": "Pantalla Completa",
   "Create_New_World": "Crear Nou Món",
   "worldNameButton": "Nom del món: ",
   "defaultWorldName": "Món Nou",
@@ -61,9 +44,6 @@
   "YT_Channel": "Mira els devlogs a youtube.com/@finalforeach",
   "Game_version_prealpha": "Versió de Cosmic Reach Pre-alfa-",
   "MAC_warning": "ADVERTÈNCIA: El Mac no està suportat en aquest moment. És poc probable que el joc funcioni.",
-  "Controller": "Controlador",
-  "Controllers": "Controladors",
-  "Controller_info": " detectat!\nEl suport del controlador està incomplet ara,\n i s'incrementarà en actualitzacions posteriors.",
   "on_state": "Activat",
   "off_state": "Desactivat",
   "World_name": "Món-",
