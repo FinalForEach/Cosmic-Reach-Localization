@@ -13,6 +13,8 @@
     "base:copper_wire": "Kobberledning",
     "base:insulated_wire": "Kobberkabel",
     "base:christmas_lights": "Julelys",
+    "base:rope": "Tau",
+    "base:chain": "Kjetting",
     "base:ingot_iron": "Jernbarre",
     "base:ingot_gold": "Gullbarre",
     "base:medkit": "Førstehjelpsskrin",
@@ -77,7 +79,5 @@
     "base:spawn_disk_umbra_eye": "Fremkallingsdiskett for umbra-øye",
     "base:eye_lens": "Øyelinse",
     "base:keycard": "Nøkkelkort",
-    "base:spawn_disk_hauler": "Fremkallingsdiskett for maurlaster",
-
-    "base:rope": "Tau"
+    "base:spawn_disk_hauler": "Fremkallingsdiskett for maurlaster"
 }
