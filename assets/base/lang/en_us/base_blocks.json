@@ -240,5 +240,10 @@
     "base:luminous_fruit::violet": "Violet Luminous Fruit",
     "base:entangled_monolith": "Entangled Monolith",
     "base:item_scanner": "Item Scanner",
-    "base:eye_sensor": "Eye Sensor"
+    "base:eye_sensor": "Eye Sensor",
+    "base:hauler_controller": "Hauler Controller",
+    "base:constructor_drone_controller": "Constructor Drone Controller",
+    "base:launch_pad": "Launch Pad",
+    "base:thruster": "Thruster",
+    "base:steering_wheel": "Steering Wheel"
 }

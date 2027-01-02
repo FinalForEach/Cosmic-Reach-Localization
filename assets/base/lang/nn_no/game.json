@@ -178,7 +178,6 @@
   "optionsCategoryControls": "Kontrollar",
   "optionsCategoryGame": "Spelet",
   "multiplayerDeleteConfirm": "Slett",
-  "base:hauler_controller": "Maurlastarkontrollar",
   "haulerActionPickUp": "Plukka opp",
   "haulerActionPutDown": "Set ned",
   "haulerActionSwap": "Byt",
@@ -211,7 +210,6 @@
   "haulerBoundsMax": "Maksimum:",
   "haulerBoundsOverlay": "Overlegg: {0}",
   "haulerStatusLabel": "Status: ",
-  "base:constructor_drone_controller": "Konstruksjonsdrone-kontrollar",
   "constructionActionBuild": "Bygg",
   "constructionActionDeconstruct": "Riv ned",
   "constructionActionCancel": "Avbryt",
@@ -229,7 +227,6 @@
   "constructionSlotBlueprint": "Planteikning:",
   "constructionSlotDrones": "Dronar:",
   "constructionBlueprintPreview": "Førehandsvisning: {0}",
-  "base:launch_pad": "Utskytningsrampe",
   "launchPadFootprint": "Rampestorleik: {0} x {1}",
   "launchPadDetectedHeight": "Raketthøgd: {0}",
   "launchPadDetectedBlocks": "Samansette blokkar: {0}",
@@ -239,7 +236,5 @@
   "launchPadStatusIdle": "Status: uverksom",
   "launchPadStatusAssembled": "Status: sett saman",
   "launchPadStatusNoBlocks": "Status: Ingen blokkar på rampa",
-  "launchPadStatusTooLarge": "Status: overstig maksimal storleik",
-  "base:thruster": "Rakettmotor",
-  "base:steering_wheel": "Styreratt"
+  "launchPadStatusTooLarge": "Status: overstig maksimal storleik"
 }

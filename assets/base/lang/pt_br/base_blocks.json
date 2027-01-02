@@ -240,5 +240,9 @@
 	"base:ladder_copper": "Escada de Cobre",
 	"base:copper_handrail": "Corrimão de Cobre",
 	"base:copper_walkway": "Passarela de Cobre",
-	"base:table_pedestal_copper": "Mesa Pedestal de Cobre"
+	"base:table_pedestal_copper": "Mesa Pedestal de Cobre",
+	"base:hauler_controller": "Controlador de Transportador",
+	"base:launch_pad": "Plataforma de Lançamento",
+	"base:thruster": "Propulsor",
+	"base:steering_wheel": "Volante"
 }

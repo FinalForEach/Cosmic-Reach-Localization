@@ -176,7 +176,6 @@
     "multiplayerDeleteConfirm": "Radera",
     "replayDescriptionSingleplayerWorld": "Inspelad från värld: {0}",
     "replayDescriptionMultiplayer": "Inspelad från flerspelarläge",
-    "base:hauler_controller": "Kånkare-kontroll",
     "haulerActionPickUp": "Plocka Upp",
     "haulerActionPutDown": "Sätt Ned",
     "haulerActionSwap": "Byt",
@@ -209,7 +208,6 @@
     "haulerBoundsMax": "Max:",
     "haulerBoundsOverlay": "Överlägg: {0}",
     "haulerStatusLabel": "Status: ",
-    "base:launch_pad": "Avfyrningsplatta",
     "launchPadFootprint": "Plattans Fotavtryck: {0} x {1}",
     "launchPadDetectedHeight": "Rakethöjd: {0}",
     "launchPadDetectedBlocks": "Infångade Block: {0}",
@@ -218,8 +216,6 @@
     "launchPadStatusIdle": "Status: Idel",
     "launchPadStatusAssembled": "Status: Montera",
     "launchPadStatusNoBlocks": "Status: Inga block på platta",
-    "launchPadStatusTooLarge": "Status: Överskrider maxstorlek",
-    "base:thruster": "Stötmotor",
-    "base:steering_wheel": "Ratt"
+    "launchPadStatusTooLarge": "Status: Överskrider maxstorlek"
     
 }

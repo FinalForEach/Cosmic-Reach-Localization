@@ -147,6 +147,12 @@
     "Dynamic_Sky": {
       "type": "string"
     },
+    "Lux_Sky": {
+      "type": "string"
+    },
+    "Umbra_Sky": {
+      "type": "string"
+    },
     "Space_Day": {
       "type": "string"
     },
@@ -220,6 +226,30 @@
       "type": "string"
     },
     "Open_Chat": {
+      "type": "string"
+    },
+    "Push_To_Talk": {
+      "type": "string"
+    },
+    "Toggle_Mute": {
+      "type": "string"
+    },
+    "Voice_Mode": {
+      "type": "string"
+    },
+    "Voice_Settings": {
+      "type": "string"
+    },
+    "Microphone": {
+      "type": "string"
+    },
+    "Disabled": {
+      "type": "string"
+    },
+    "voiceVolume": {
+      "type": "string"
+    },
+    "micVolume": {
       "type": "string"
     },
     "No_Clip": {
@@ -387,6 +417,9 @@
     "gamemode_creative": {
       "type": "string"
     },
+    "gamemode_spectator": {
+      "type": "string"
+    },
     "zone_base:earth": {
       "type": "string"
     },
@@ -406,6 +439,15 @@
       "type": "string"
     },
     "zone_base:earth_legacy": {
+      "type": "string"
+    },
+    "zone_base:lux": {
+      "type": "string"
+    },
+    "zone_base:umbra": {
+      "type": "string"
+    },
+    "zone_base:city_255": {
       "type": "string"
     },
     "comingSoon": {
@@ -462,6 +504,9 @@
     "genericSelectionSearch": {
       "type": "string"
     },
+    "multiplayerLanLabel": {
+      "type": "string"
+    },
     "fullscreenModeButton": {
       "type": "string"
     },
@@ -470,7 +515,217 @@
     },
     "fullscreenBorderless": {
       "type": "string"
+    },
+    "replaySpectatorName": {
+      "type": "string"
+    },
+    "worldSelectReplayPrefix": {
+      "type": "string"
+    },
+    "worldDescriptionReplayGamemode": {
+      "type": "string"
+    },
+    "worldDescriptionReplayType": {
+      "type": "string"
+    },
+    "replayDescriptionSingleplayerWorld": {
+      "type": "string"
+    },
+    "replayDescriptionMultiplayer": {
+      "type": "string"
+    },
+    "optionsCategoryGraphics": {
+      "type": "string"
+    },
+    "optionsCategoryAudio": {
+      "type": "string"
+    },
+    "optionsCategoryControls": {
+      "type": "string"
+    },
+    "optionsCategoryGame": {
+      "type": "string"
+    },
+    "multiplayerDeleteConfirm": {
+      "type": "string"
+    },
+    "haulerActionPickUp": {
+      "type": "string"
+    },
+    "haulerActionPutDown": {
+      "type": "string"
+    },
+    "haulerActionSwap": {
+      "type": "string"
+    },
+    "haulerStatusIdle": {
+      "type": "string"
+    },
+    "haulerStatusDispatchedPickUp": {
+      "type": "string"
+    },
+    "haulerStatusDispatchedPutDown": {
+      "type": "string"
+    },
+    "haulerStatusDispatchedSwap": {
+      "type": "string"
+    },
+    "haulerStatusNoMatchingMapping": {
+      "type": "string"
+    },
+    "haulerStatusNothingToPickUp": {
+      "type": "string"
+    },
+    "haulerStatusPayloadTooLarge": {
+      "type": "string"
+    },
+    "haulerStatusNoSpaceInBounds": {
+      "type": "string"
+    },
+    "haulerStatusNoIdleEmptyHauler": {
+      "type": "string"
+    },
+    "haulerStatusNoIdleCarryingHauler": {
+      "type": "string"
+    },
+    "haulerStatusNoIdleHauler": {
+      "type": "string"
+    },
+    "haulerStatusPathBlocked": {
+      "type": "string"
+    },
+    "haulerStateIdle": {
+      "type": "string"
+    },
+    "haulerStateMovingToPickUp": {
+      "type": "string"
+    },
+    "haulerStateMovingToPutDown": {
+      "type": "string"
+    },
+    "haulerStateMovingToSwap": {
+      "type": "string"
+    },
+    "haulerCarryingBlocks": {
+      "type": "string"
+    },
+    "haulerUnlink": {
+      "type": "string"
+    },
+    "haulerNoneLinked": {
+      "type": "string"
+    },
+    "haulerTabBounds": {
+      "type": "string"
+    },
+    "tabLasers": {
+      "type": "string"
+    },
+    "tabBattery": {
+      "type": "string"
+    },
+    "batteryLaserToggleInput": {
+      "type": "string"
+    },
+    "batteryLaserToggleOutput": {
+      "type": "string"
+    },
+    "haulerTabHaulers": {
+      "type": "string"
+    },
+    "haulerBoundsMin": {
+      "type": "string"
+    },
+    "haulerBoundsMax": {
+      "type": "string"
+    },
+    "haulerBoundsOverlay": {
+      "type": "string"
+    },
+    "haulerStatusLabel": {
+      "type": "string"
+    },
+    "constructionActionBuild": {
+      "type": "string"
+    },
+    "constructionActionDeconstruct": {
+      "type": "string"
+    },
+    "constructionActionCancel": {
+      "type": "string"
+    },
+    "constructionStatusIdle": {
+      "type": "string"
+    },
+    "constructionStatusBuilding": {
+      "type": "string"
+    },
+    "constructionStatusDeconstructing": {
+      "type": "string"
+    },
+    "constructionStatusNoBlueprint": {
+      "type": "string"
+    },
+    "constructionStatusNoDrones": {
+      "type": "string"
+    },
+    "constructionStatusMissingMaterials": {
+      "type": "string"
+    },
+    "constructionStatusStorageFull": {
+      "type": "string"
+    },
+    "constructionStatusNoMatchingMapping": {
+      "type": "string"
+    },
+    "constructionTabStorage": {
+      "type": "string"
+    },
+    "constructionTabMaterials": {
+      "type": "string"
+    },
+    "constructionNoMaterialsRequired": {
+      "type": "string"
+    },
+    "constructionSlotBlueprint": {
+      "type": "string"
+    },
+    "constructionSlotDrones": {
+      "type": "string"
+    },
+    "constructionBlueprintPreview": {
+      "type": "string"
+    },
+    "launchPadFootprint": {
+      "type": "string"
+    },
+    "launchPadDetectedHeight": {
+      "type": "string"
+    },
+    "launchPadDetectedBlocks": {
+      "type": "string"
+    },
+    "launchPadOverlay": {
+      "type": "string"
+    },
+    "launchPadAssemble": {
+      "type": "string"
+    },
+    "launchPadResetBounds": {
+      "type": "string"
+    },
+    "launchPadStatusIdle": {
+      "type": "string"
+    },
+    "launchPadStatusAssembled": {
+      "type": "string"
+    },
+    "launchPadStatusNoBlocks": {
+      "type": "string"
+    },
+    "launchPadStatusTooLarge": {
+      "type": "string"
     }
   },
-  "minProperties": 144
+  "minProperties": 233
 }

@@ -173,7 +173,6 @@
 	"multiplayerDeleteConfirm": "Deletar",
 	"replayDescriptionSingleplayerWorld": "Gravado no Mundo: {0}",
 	"replayDescriptionMultiplayer": "Gravado em Mundo Multiplayer",
-	"base:hauler_controller": "Controlador de Transportador",
 	"haulerActionPickUp": "Pegar",
 	"haulerActionPutDown": "Colocar",
 	"haulerActionSwap": "Trocar",
@@ -206,7 +205,6 @@
 	"haulerBoundsMax": "Máx:",
 	"haulerBoundsOverlay": "Sobreposição: {0}",
 	"haulerStatusLabel": "Estado: ",
-	"base:launch_pad": "Plataforma de Lançamento",
 	"launchPadFootprint": "Área ocupada pela base: {0} x {1}",
 	"launchPadDetectedHeight": "Altura do Foguete: {0}",
 	"launchPadDetectedBlocks": "Blocos Capturados: {0}",
@@ -215,7 +213,5 @@
 	"launchPadStatusIdle": "Estado: Ocioso",
 	"launchPadStatusAssembled": "Estado: Montado",
 	"launchPadStatusNoBlocks": "Estado: Não há blocos na plataforma",
-	"launchPadStatusTooLarge": "Estado: Excede Tamanho Máximo",
-	"base:thruster": "Propulsor",
-	"base:steering_wheel": "Volante"
+	"launchPadStatusTooLarge": "Estado: Excede Tamanho Máximo"
 }

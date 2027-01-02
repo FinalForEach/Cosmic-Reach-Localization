@@ -241,5 +241,9 @@
     "base:copper_handrail": "Kopparhandräcke",
     "base:copper_walkway": "Koppargång",
     "base:table_pedestal_copper": "Kopparpiedestalbord",
-    "base:3splitter_belt": "3-Klyvarbälte"
+    "base:3splitter_belt": "3-Klyvarbälte",
+    "base:hauler_controller": "Kånkare-kontroll",
+    "base:launch_pad": "Avfyrningsplatta",
+    "base:thruster": "Stötmotor",
+    "base:steering_wheel": "Ratt"
 }

@@ -241,5 +241,10 @@
     "base:luminous_fruit::violet": "Fiolett glødefrukt",
     "base:entangled_monolith": "Forknytt monolitt",
     "base:item_scanner": "Gjenstandskanner",
-    "base:eye_sensor": "Øyesensor"
+    "base:eye_sensor": "Øyesensor",
+    "base:hauler_controller": "Maurlaster-kontroller",
+    "base:constructor_drone_controller": "Konstruksjonsdrone-kontrollar",
+    "base:launch_pad": "Utskytningsrampe",
+    "base:thruster": "Rakettmotor",
+    "base:steering_wheel": "Styreratt"
 }

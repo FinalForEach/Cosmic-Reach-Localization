@@ -175,7 +175,6 @@
   "optionsCategoryControls": "Controls",
   "optionsCategoryGame": "Game",
   "multiplayerDeleteConfirm": "Delete",
-  "base:hauler_controller": "Hauler Controller",
   "haulerActionPickUp": "Pick Up",
   "haulerActionPutDown": "Put Down",
   "haulerActionSwap": "Swap",
@@ -208,7 +207,6 @@
   "haulerBoundsMax": "Max:",
   "haulerBoundsOverlay": "Overlay: {0}",
   "haulerStatusLabel": "Status: ",
-  "base:constructor_drone_controller": "Constructor Drone Controller",
   "constructionActionBuild": "Build",
   "constructionActionDeconstruct": "Deconstruct",
   "constructionActionCancel": "Cancel",
@@ -226,7 +224,6 @@
   "constructionSlotBlueprint": "Blueprint:",
   "constructionSlotDrones": "Drones:",
   "constructionBlueprintPreview": "Preview: {0}",
-  "base:launch_pad": "Launch Pad",
   "launchPadFootprint": "Pad Footprint: {0} x {1}",
   "launchPadDetectedHeight": "Rocket Height: {0}",
   "launchPadDetectedBlocks": "Captured Blocks: {0}",
@@ -236,7 +233,5 @@
   "launchPadStatusIdle": "Status: Idle",
   "launchPadStatusAssembled": "Status: Assembled",
   "launchPadStatusNoBlocks": "Status: No blocks on pad",
-  "launchPadStatusTooLarge": "Status: Exceeds max size",
-  "base:thruster": "Thruster",
-  "base:steering_wheel": "Steering Wheel"
+  "launchPadStatusTooLarge": "Status: Exceeds max size"
 }

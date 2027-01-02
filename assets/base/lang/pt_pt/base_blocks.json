@@ -239,5 +239,9 @@
     "base:luminous_fruit::violet": "Fruta Luminosa Violeta",
     "base:entangled_monolith": "Monolito Entrelaçado",
     "base:item_scanner": "Leitor de Itens",
-    "base:eye_sensor": "Sensor Ocular"
+    "base:eye_sensor": "Sensor Ocular",
+    "base:hauler_controller": "Controlador de Transportador",
+    "base:launch_pad": "Plataforma de Lançamento",
+    "base:thruster": "Propulsor",
+    "base:steering_wheel": "Volante"
 }
