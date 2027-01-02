@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/key_names.schema.json",
+  "title": "Cosmic Reach language (key_names.json)",
+  "description": "FinalForEach's Cosmic Reach game localization language schema for key_names.json",
+  "additionalProperties": false,
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "mouseLeftButton": {
+      "type": "string"
+    },
+    "mouseMiddleButton": {
+      "type": "string"
+    },
+    "mouseRightButton": {
+      "type": "string"
+    },
+    "mouseBackButton": {
+      "type": "string"
+    },
+    "mouseForwardButton": {
+      "type": "string"
+    },
+    "keySpace": {
+      "type": "string"
+    },
+    "keyTab": {
+      "type": "string"
+    },
+    "keyEnter": {
+      "type": "string"
+    },
+    "keyEscape": {
+      "type": "string"
+    },
+    "keyBackspace": {
+      "type": "string"
+    },
+    "keyDelete": {
+      "type": "string"
+    },
+    "keyLeftShift": {
+      "type": "string"
+    },
+    "keyRightShift": {
+      "type": "string"
+    },
+    "keyLeftControl": {
+      "type": "string"
+    },
+    "keyRightControl": {
+      "type": "string"
+    },
+    "keyLeftAlt": {
+      "type": "string"
+    },
+    "keyRightAlt": {
+      "type": "string"
+    },
+    "keyUp": {
+      "type": "string"
+    },
+    "keyDown": {
+      "type": "string"
+    },
+    "keyLeft": {
+      "type": "string"
+    },
+    "keyRight": {
+      "type": "string"
+    },
+    "keyHome": {
+      "type": "string"
+    },
+    "keyEnd": {
+      "type": "string"
+    },
+    "keyInsert": {
+      "type": "string"
+    },
+    "keyPageUp": {
+      "type": "string"
+    },
+    "keyPageDown": {
+      "type": "string"
+    },
+    "keyCapsLock": {
+      "type": "string"
+    },
+    "keyNumLock": {
+      "type": "string"
+    },
+    "keyScrollLock": {
+      "type": "string"
+    },
+    "keyPrintScreen": {
+      "type": "string"
+    },
+    "keyPause": {
+      "type": "string"
+    },
+    "keyMenu": {
+      "type": "string"
+    },
+    "keyNumpad": {
+      "type": "string"
+    },
+    "keyUnknown": {
+      "type": "string"
+    }
+  },
+  "minProperties": 35
+}

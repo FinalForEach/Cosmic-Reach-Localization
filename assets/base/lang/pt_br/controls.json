@@ -24,11 +24,6 @@
 	"Change_Perspective": "Mudar Perspectiva",
 	"Reload_Shaders": "Recarregar shaders",
 	"Fullscreen": "Tela cheia",
-	"mouseLeftButton": "Botão esquerdo do mouse",
-	"mouseMiddleButton": "Botão do meio do mouse ",
-	"mouseRightButton": "Botão direito do mouse",
-	"mouseBackButton": "Polegar do mouse",
-	"mouseForwardButton": "Polegar do mouse 2",
 	"Controller": "Controle",
 	"Controllers": "Controles",
 	"Controller_info": " detectado!\nSuporte para controle está incompleto no momento,\ne será melhorado em atualizações futuras."

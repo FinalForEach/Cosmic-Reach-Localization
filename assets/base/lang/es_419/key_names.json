@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Clic izquierdo",
+  "mouseMiddleButton": "Botón central",
+  "mouseRightButton": "Clic derecho",
+  "mouseBackButton": "Botón de retroceso",
+  "mouseForwardButton": "Botón de avance"
+}

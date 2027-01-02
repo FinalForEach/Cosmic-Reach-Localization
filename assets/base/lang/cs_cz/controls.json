@@ -22,11 +22,6 @@
   "Change_Perspective": "Změnit perspektivu",
   "Reload_Shaders": "Znovu načíst shadery",
   "Fullscreen": "Na celou obrazovku",
-  "mouseLeftButton": "Levé tlačítko",
-  "mouseMiddleButton": "Střední tlačítko",
-  "mouseRightButton": "Pravé tlačítko",
-  "mouseBackButton": "Tlačítko dozadu",
-  "mouseForwardButton": "Tlačítko dopředu",
   "Controller": "Ovladač detekován",
   "Controllers": "Ovladače detekovány",
   "Controller_info": "!\nPodpora ovladačů není ještě dokončená,\na bude vylepšena v budoucích updatech."

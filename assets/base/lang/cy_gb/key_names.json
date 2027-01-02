@@ -1,0 +1,8 @@
+{
+    "$schema": "../key_names.schema.json",
+    "mouseLeftButton": "Botwm Chwith",
+    "mouseMiddleButton": "Botwm Canol",
+    "mouseRightButton": "Botwm Dde",
+    "mouseBackButton": "Botwm Yn ôl",
+    "mouseForwardButton": "Botwm Ymlaen"
+}

@@ -24,11 +24,6 @@
     "Change_Perspective": "Ändra perspektiv",
     "Reload_Shaders": "Ladda om shaders",
     "Fullscreen": "Helskärm",
-    "mouseLeftButton": "Vänsterknappen",
-    "mouseMiddleButton": "Mittenknappen",
-    "mouseRightButton": "Högerknappen",
-    "mouseBackButton": "Tillbakaknappen",
-    "mouseForwardButton": "Framåtknappen",
     "Controller": "Kontroll",
     "Controllers": "Kontroller",
     "Controller_info": " upptäckt(a)!\nKontroll-stöd är för närvarande inte fullt implementerat,\noch kommer att förbättras i kommande uppdateringar."

@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Sol Düğme",
+  "mouseMiddleButton": "Orta Düğme",
+  "mouseRightButton": "Sağ Düğme",
+  "mouseBackButton": "Geri Düğmesi",
+  "mouseForwardButton": "İleri Düğmesi"
+}

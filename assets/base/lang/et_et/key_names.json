@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Vasak Nupp",
+  "mouseMiddleButton": "Keskmine Nupp",
+  "mouseRightButton": "Parem Nupp",
+  "mouseBackButton": "Tagasi- Nupp",
+  "mouseForwardButton": "Edasi- Nupp"
+}

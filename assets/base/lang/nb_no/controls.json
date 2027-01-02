@@ -24,11 +24,6 @@
   "Change_Perspective": "Veksle perspektiv",
   "Reload_Shaders": "Last inn Shaders på nytt",
   "Fullscreen": "Fullskjerm",
-  "mouseLeftButton": "Venstre museknapp",
-  "mouseMiddleButton": "Rulleknapp",
-  "mouseRightButton": "Høyre museknapp",
-  "mouseBackButton": "Bakre museknapp",
-  "mouseForwardButton": "Fremre museknapp",
   "Controller": "Kontroller",
   "Controllers": "Kontrollere",
   "Controller_info": " oppdaget!\nStøtte av kontrollere er foreløpig ufullstendig,\nog vil bli forbedret i senere oppdateringer."

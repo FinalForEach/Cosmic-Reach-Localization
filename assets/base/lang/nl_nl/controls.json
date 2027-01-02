@@ -21,11 +21,6 @@
   "No_Clip": "Vrij bewegen",
   "Reload_Shaders": "Shaders herladen",
   "Fullscreen": "Volledig scherm",
-  "mouseLeftButton": "linkermuisknop",
-  "mouseMiddleButton": "middelste muisknop",
-  "mouseRightButton": "rechtermuisknop",
-  "mouseBackButton": "terugknop",
-  "mouseForwardButton": "vooruitknop",
   "Controller": "Controller",
   "Controllers": "Controllers",
   "Controller_info": " gedetecteerd!\nControllerondersteuning is op dit moment incompleet,\nen zal in komende updates verbeterd worden."

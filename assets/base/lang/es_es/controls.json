@@ -24,11 +24,6 @@
   "Change_Perspective": "Cambiar perspectiva",
   "Reload_Shaders": "Reiniciar shaders",
   "Fullscreen": "Pantalla completa",
-  "mouseLeftButton": "Click izquierdo",
-  "mouseMiddleButton": "Click de la rueda",
-  "mouseRightButton": "Click derecho",
-  "mouseBackButton": "Anterior (ratón)",
-  "mouseForwardButton": "Siguiente (ratón)",
   "Controller": "Mando",
   "Controllers": "Mandos",
   "Controller_info": " detectado!\nLa compatibilidad con mandos está incompleta en este momento,\ny será mejorada en futuras actualizaciones."

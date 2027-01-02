@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Levé tlačítko",
+  "mouseMiddleButton": "Střední tlačítko",
+  "mouseRightButton": "Pravé tlačítko",
+  "mouseBackButton": "Tlačítko dozadu",
+  "mouseForwardButton": "Tlačítko dopředu"
+}

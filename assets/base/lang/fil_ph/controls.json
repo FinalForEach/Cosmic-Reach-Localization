@@ -22,11 +22,6 @@
   "Change_Perspective": "Magpalit ng Pananaw",
   "Reload_Shaders": "I-reload ang mga Shaders",
   "Fullscreen": "Magfullscreen",
-  "mouseLeftButton": "Kaliwang Pindutan",
-  "mouseMiddleButton": "Gitnang Pindutan",
-  "mouseRightButton": "Kanang Pindutan",
-  "mouseBackButton": "Pambalikang Pindutan",
-  "mouseForwardButton": "Pasulong na Pindutan",
   "Controller": "Controller",
   "Controllers": "Controllers",
   "Controller_info": " ay nakita!\nHindi pa kumpleto ang suporta para sa mga controllers,\nat ipagpapabuti pa ito sa susunod na mga pagbabago."

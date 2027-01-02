@@ -22,11 +22,6 @@
   "Change_Perspective": "Змінити точку зору",
   "Reload_Shaders": "Перезавантажити шейдери",
   "Fullscreen": "Повний екран",
-  "mouseLeftButton": "Ліва кнопка миші",
-  "mouseMiddleButton": "Середня кнопка миші",
-  "mouseRightButton": "Права кнопка миші",
-  "mouseBackButton": "Кнопка миші 'назад'",
-  "mouseForwardButton": "Кнопка миші 'вперед'",
   "Controller": "Контролер",
   "Controllers": "Контролери",
   "Controller_info": " виявлено!\nПідтримка контролеру наразі не завершена,\nі буде покращена у майбутніх оновленнях."

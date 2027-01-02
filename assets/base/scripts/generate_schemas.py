@@ -52,6 +52,17 @@ SCHEMA_SPECS = [
         },
         "metadata_override": False,
     },
+    {
+        "input": LANG_DIR / "en_us" / "key_names.json",
+        "output": LANG_DIR / "key_names.schema.json",
+        "predefined": {
+            "$id": "https://raw.githubusercontent.com/FinalForEach/Cosmic-Reach-Localization/master/assets/base/lang/key_names.schema.json",
+            "title": "Cosmic Reach language (key_names.json)",
+            "description": "FinalForEach's Cosmic Reach game localization language schema for key_names.json",
+            "additionalProperties": False,
+        },
+        "metadata_override": False,
+    },
 ]
 
 

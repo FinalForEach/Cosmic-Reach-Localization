@@ -22,11 +22,6 @@
     "Change_Perspective": "Schimbă Perspectiva",
     "Reload_Shaders": "Reîncarcă shader-ele",
     "Fullscreen": "Ecran complet",
-    "mouseLeftButton": "Click stânga",
-    "mouseMiddleButton": "Rotiță",
-    "mouseRightButton": "Click dreapta",
-    "mouseBackButton": "Back Button",
-    "mouseForwardButton": "Forward Button",
     "Controller": "Controller",
     "Controllers": "Controllere",
     "Controller_info": " detectat!\nCompatibilitatea cu controllerul este momentan incompletă,\nși va fi îmbunătățită în update-uri viitoare."

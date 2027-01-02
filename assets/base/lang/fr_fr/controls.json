@@ -22,11 +22,6 @@
   "Change_Perspective": "Changez de perspective",
   "Reload_Shaders": "Recharger les shaders",
   "Fullscreen": "Plein écran",
-  "mouseLeftButton": "Bouton gauche",
-  "mouseMiddleButton": "Molette",
-  "mouseRightButton": "Bouton droit",
-  "mouseBackButton": "Bouton retour",
-  "mouseForwardButton": "Bouton avant",
   "Controller": "Manette",
   "Controllers": "Manettes",
   "Controller_info": " détecté !\nLa prise en charge des manettes est incomplète pour l'instant,\net sera améliorée dans des mises à jour ultérieures."

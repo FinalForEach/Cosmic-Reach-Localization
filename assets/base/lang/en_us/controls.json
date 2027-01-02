@@ -24,11 +24,6 @@
   "Change_Perspective": "Change Perspective",
   "Reload_Shaders": "Reload Shaders",
   "Fullscreen": "Fullscreen",
-  "mouseLeftButton": "Left Button",
-  "mouseMiddleButton": "Middle Button",
-  "mouseRightButton": "Right Button",
-  "mouseBackButton": "Back Button",
-  "mouseForwardButton": "Forward Button",
   "Controller": "Controller",
   "Controllers": "Controllers",
   "Controller_info": " detected!\nController support is incomplete now,\nand will be improved in later updates."

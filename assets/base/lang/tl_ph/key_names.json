@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Kaliwáng Pindútan",
+  "mouseMiddleButton": "Gitnáng Pindútan",
+  "mouseRightButton": "Kánang Pindútan",
+  "mouseBackButton": "Pambalikang Pindútan",
+  "mouseForwardButton": "Pasulóng na Pindútan"
+}

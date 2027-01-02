@@ -24,11 +24,6 @@
     "Change_Perspective": "Cambia Prospettiva",
     "Reload_Shaders": "Ricarica le Shaders",
     "Fullscreen": "Schermo Intero",
-    "mouseLeftButton": "Pulsante Sinistro",
-    "mouseMiddleButton": "Pulsante Centrale",
-    "mouseRightButton": "Pulsante Destro",
-    "mouseBackButton": "Pulsante Indietro",
-    "mouseForwardButton": "Pulsante Avanti",
     "Controller": "Controller",
     "Controllers": "Controller",
     "Controller_info": " rilevato!\nIl supporto dei controller è incompleto al momento,\ne sarà migliorato negli aggiornamenti futuri."

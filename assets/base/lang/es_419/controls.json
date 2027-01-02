@@ -24,11 +24,6 @@
   "Change_Perspective": "Cambiar perspectiva",
   "Reload_Shaders": "Recargar shaders",
   "Fullscreen": "Pantalla completa",
-  "mouseLeftButton": "Clic izquierdo",
-  "mouseMiddleButton": "Botón central",
-  "mouseRightButton": "Clic derecho",
-  "mouseBackButton": "Botón de retroceso",
-  "mouseForwardButton": "Botón de avance",
   "Controller": "¡Mando",
   "Controllers": "¡Mandos",
   "Controller_info": " detectado(s)!\nEl soporte para mandos está incompleto en este momento,\ny será mejorado en futuras actualizaciones."

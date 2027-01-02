@@ -22,11 +22,6 @@
   "Change_Perspective": "Ubah Perspektif",
   "Reload_Shaders": "Muat Ulang Shader",
   "Fullscreen": "Layar Penuh",
-  "mouseLeftButton": "Tombol Kiri",
-  "mouseMiddleButton": "Tombol Tengah",
-  "mouseRightButton": "Tombol Kanan",
-  "mouseBackButton": "Tombol Belakang",
-  "mouseForwardButton": "Tombol Depan",
   "Controller": "Pengontrol",
   "Controllers": "Beberapa pengontrol",
   "Controller_info": " terdeteksi!\nDukungan pengontrol saat ini belum lengkap,\ndan akan ditingkatkan pada masa mendatang."

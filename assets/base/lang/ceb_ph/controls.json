@@ -22,11 +22,6 @@
   "Change_Perspective": "Pagbalhin ug Panan-aw",
   "Reload_Shaders": "Kargahon Pag-usab ang mga Tiglandong",
   "Fullscreen": "Puno nga Tabil",
-  "mouseLeftButton": "Wala nga Matuplok",
-  "mouseMiddleButton": "Tunga nga Matuplok",
-  "mouseRightButton": "Tuo nga Matuplok",
-  "mouseBackButton": "Likod nga Matuplok",
-  "mouseForwardButton": "Unahan nga Matuplok",
   "Controller": "Tigkontrol",
   "Controllers": "Mga Tigkontrol",
   "Controller_info": " nakita-an!\nDili kumpleto ang suporta sa mga tigkontrol,\nug palamboon pa sa sunod nga mga pagbag-o."

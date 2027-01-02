@@ -20,11 +20,6 @@
   "No_Clip": "No-Clip",
   "Reload_Shaders": "Värskenda Shaderid",
   "Fullscreen": "Täisekraan",
-  "mouseLeftButton": "Vasak Nupp",
-  "mouseMiddleButton": "Keskmine Nupp",
-  "mouseRightButton": "Parem Nupp",
-  "mouseBackButton": "Tagasi- Nupp",
-  "mouseForwardButton": "Edasi- Nupp",
   "Controller": "Kontroller",
   "Controllers": "Kontrollerid",
   "Controller_info": " tuvastatud!\nKontrolleritoetus on hetkel puudulik,\nja toetust parandatagse tulevikus uuendustega."

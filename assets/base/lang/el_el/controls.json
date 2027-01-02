@@ -24,11 +24,6 @@
   "Change_Perspective": "Αλλαγή Οπτικής Γωνίας",
   "Reload_Shaders": "Επαναφόρτωση Shaders",
   "Fullscreen": "Πλήρης Οθόνη",
-  "mouseLeftButton": "Αριστερό Πλήκτρο",
-  "mouseMiddleButton": "Μεσαίο Πλήκτρο",
-  "mouseRightButton": "Δεξί Πλήκτρο",
-  "mouseBackButton": "Πίσω Πλήκτρο",
-  "mouseForwardButton": "Εμπρός Πλήκτρο",
   "Controller": "Χειριστήριο",
   "Controllers": "Χειριστήρια",
   "Controller_info": " έγινε εντοπισμός!\nΗ υποστήριξη για χειριστήρια δεν είναι πλήρης τώρα,\nκαι θα βελτιωθεί σε μεταγενέστερες ενημερώσεις."

@@ -1,0 +1,8 @@
+{
+    "$schema": "../key_names.schema.json",
+    "mouseLeftButton": "왼쪽 버튼",
+    "mouseMiddleButton": "가운데 버튼",
+    "mouseRightButton": "오른쪽 버튼",
+    "mouseBackButton": "마우스 버튼 4",
+    "mouseForwardButton": "마우스 버튼 5"
+}

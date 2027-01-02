@@ -1,0 +1,8 @@
+{
+    "$schema": "../key_names.schema.json",
+    "mouseLeftButton": "左键",
+    "mouseMiddleButton": "中键",
+    "mouseRightButton": "右键",
+    "mouseBackButton": "后退键",
+    "mouseForwardButton": "前进键"
+}

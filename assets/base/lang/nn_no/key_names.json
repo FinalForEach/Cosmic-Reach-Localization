@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Venstre museknapp",
+  "mouseMiddleButton": "Rulleknapp",
+  "mouseRightButton": "Høgre museknapp",
+  "mouseBackButton": "Bakre museknapp",
+  "mouseForwardButton": "Fremre museknapp"
+}

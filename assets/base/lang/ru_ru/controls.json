@@ -24,11 +24,6 @@
     "Change_Perspective": "Изменить перспективу",
     "Reload_Shaders": "Перезагрузить шейдеры",
     "Fullscreen": "Полный экран",
-    "mouseLeftButton": "Левая кнопка мыши",
-    "mouseMiddleButton": "Средняя кнопка мыши",
-    "mouseRightButton": "Правая кнопка мыши",
-    "mouseBackButton": "Передняя боковая кнопка мыши",
-    "mouseForwardButton": "Задняя боковая кнопка мыши",
     "Controller": "Контроллер",
     "Controllers": "Контроллеры",
     "Controller_info": " обнаружен!\nПоддержка контроллеров ещё не готова до конца,\nи будет улучшена в будущих версиях."

@@ -22,11 +22,6 @@
     "Change_Perspective": "切换视角",
     "Reload_Shaders": "重新加载着色器",
     "Fullscreen": "全屏",
-    "mouseLeftButton": "左键",
-    "mouseMiddleButton": "中键",
-    "mouseRightButton": "右键",
-    "mouseBackButton": "后退键",
-    "mouseForwardButton": "前进键",
     "Controller": "控制器",
     "Controllers": "控制器",
     "Controller_info": " 已检测到!控制器支持目前尚不完善,将在以后的更新中改进。"

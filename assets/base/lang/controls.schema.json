@@ -81,21 +81,6 @@
     "Fullscreen": {
       "type": "string"
     },
-    "mouseLeftButton": {
-      "type": "string"
-    },
-    "mouseMiddleButton": {
-      "type": "string"
-    },
-    "mouseRightButton": {
-      "type": "string"
-    },
-    "mouseBackButton": {
-      "type": "string"
-    },
-    "mouseForwardButton": {
-      "type": "string"
-    },
     "Controller": {
       "type": "string"
     },
@@ -106,5 +91,5 @@
       "type": "string"
     }
   },
-  "minProperties": 33
+  "minProperties": 28
 }

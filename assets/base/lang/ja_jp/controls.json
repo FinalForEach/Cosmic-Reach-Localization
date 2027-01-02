@@ -24,11 +24,6 @@
   "Change_Perspective": "視点を切り替える",
   "Reload_Shaders": "シェーダーをリロード",
   "Fullscreen": "フルスクリーン",
-  "mouseLeftButton": "左ボタン",
-  "mouseMiddleButton": "中央ボタン",
-  "mouseRightButton": "右ボタン",
-  "mouseBackButton": "戻るボタン",
-  "mouseForwardButton": "進むボタン",
   "Controller": "コントローラー",
   "Controllers": "コントローラー",
   "Controller_info": " 検出!\nコントローラーのサポートは現在不完全であり、\n今後のアップデートで改善されます。"

@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Tombol Kiri",
+  "mouseMiddleButton": "Tombol Tengah",
+  "mouseRightButton": "Tombol Kanan",
+  "mouseBackButton": "Tombol Belakang",
+  "mouseForwardButton": "Tombol Depan"
+}

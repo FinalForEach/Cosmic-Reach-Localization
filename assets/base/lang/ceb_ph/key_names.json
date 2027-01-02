@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Wala nga Matuplok",
+  "mouseMiddleButton": "Tunga nga Matuplok",
+  "mouseRightButton": "Tuo nga Matuplok",
+  "mouseBackButton": "Likod nga Matuplok",
+  "mouseForwardButton": "Unahan nga Matuplok"
+}

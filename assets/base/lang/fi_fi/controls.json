@@ -21,11 +21,6 @@
   "No_Clip": "No-Clip",
   "Reload_Shaders": "Uudelleenlataa Shaderit",
   "Fullscreen": "Kokonäyttötila",
-  "mouseLeftButton": "Vasen Nappi",
-  "mouseMiddleButton": "Keskinappi",
-  "mouseRightButton": "Oikea Nappi",
-  "mouseBackButton": "Takaisin- nappi",
-  "mouseForwardButton": "Eteenpäin- Nappi",
   "Controller": "Ohjain",
   "Controllers": "Ohjaimet",
   "Controller_info": " tunnistettu!\nOhjaintuki on keskeneräinen,\nja sitä tullaan tulevaisuudessa parantamaan päivityksillä."

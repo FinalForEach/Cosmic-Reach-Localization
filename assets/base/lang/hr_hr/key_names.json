@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Lijevi Gumb",
+  "mouseMiddleButton": "Srednji Gumb",
+  "mouseRightButton": "Desni Gumb",
+  "mouseBackButton": "Gumb za Natrag",
+  "mouseForwardButton": "Gumb za Naprijed"
+}

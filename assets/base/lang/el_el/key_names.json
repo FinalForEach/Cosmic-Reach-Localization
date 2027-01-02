@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Αριστερό Πλήκτρο",
+  "mouseMiddleButton": "Μεσαίο Πλήκτρο",
+  "mouseRightButton": "Δεξί Πλήκτρο",
+  "mouseBackButton": "Πίσω Πλήκτρο",
+  "mouseForwardButton": "Εμπρός Πλήκτρο"
+}

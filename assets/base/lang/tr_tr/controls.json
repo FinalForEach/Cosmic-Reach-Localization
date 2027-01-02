@@ -22,11 +22,6 @@
   "Change_Perspective": "Perspektifi Değiştir",
   "Reload_Shaders": "Gölgelendirmeleri Yenile",
   "Fullscreen": "Tam Ekran",
-  "mouseLeftButton": "Sol Düğme",
-  "mouseMiddleButton": "Orta Düğme",
-  "mouseRightButton": "Sağ Düğme",
-  "mouseBackButton": "Geri Düğmesi",
-  "mouseForwardButton": "İleri Düğmesi",
   "Controller": "Kontrolcü",
   "Controllers": "Kontrolcüler",
   "Controller_info": " algılandı!\nKontrolcü desteği şu anda tamamlanmamıştır,\n ve ilerleyen güncellemelerde geliştirilecektir.."

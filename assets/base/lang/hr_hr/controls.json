@@ -21,11 +21,6 @@
   "No_Clip": "No-Clip",
   "Reload_Shaders": "Ponovo učitaj Shadere",
   "Fullscreen": "Cijeli ekran",
-  "mouseLeftButton": "Lijevi Gumb",
-  "mouseMiddleButton": "Srednji Gumb",
-  "mouseRightButton": "Desni Gumb",
-  "mouseBackButton": "Gumb za Natrag",
-  "mouseForwardButton": "Gumb za Naprijed",
   "Controller": "Kontroler",
   "Controllers": "Kontroleri",
   "Controller_info": " detektiran!\nPodrška za kontrolere nije dovršena,\ni biti će poboljšana u sljedećim ažuriranjima."

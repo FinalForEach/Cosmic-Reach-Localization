@@ -21,11 +21,6 @@
   "No_Clip": "Fly",
   "Reload_Shaders": "Reload eyeballs",
   "Fullscreen": "See yer whole ship",
-  "mouseLeftButton": "Steer Left",
-  "mouseMiddleButton": "Steer Forward",
-  "mouseRightButton": "Steer Right",
-  "mouseBackButton": "Retreat Button",
-  "mouseForwardButton": "Ahead Button",
   "Controller": "Controller",
   "Controllers": "Controllers",
   "Controller_info": " discovered!\nController support ain't done yet,\nand will be improved later."

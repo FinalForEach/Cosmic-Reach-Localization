@@ -24,11 +24,6 @@
     "Change_Perspective": "Mudar Perspetiva",
     "Reload_Shaders": "Recarregar Shaders",
     "Fullscreen": "Tela Cheia",
-    "mouseLeftButton": "Botão Esquerdo",
-    "mouseMiddleButton": "Botão Central",
-    "mouseRightButton": "Botão Direito",
-    "mouseBackButton": "Botão de Voltar",
-    "mouseForwardButton": "Botão de Avançar",
     "Controller": "Controlador",
     "Controllers": "Controladores",
     "Controller_info": " detetado!Suporte para controladores está incompleto,e será melhorado em versões futuras."

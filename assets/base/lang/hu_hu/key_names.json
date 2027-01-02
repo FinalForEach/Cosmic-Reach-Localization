@@ -1,0 +1,8 @@
+{
+  "$schema": "../key_names.schema.json",
+  "mouseLeftButton": "Bal gomb",
+  "mouseMiddleButton": "Középső gomb",
+  "mouseRightButton": "Jobb gomb",
+  "mouseBackButton": "Vissza gomb",
+  "mouseForwardButton": "Előre gomb"
+}

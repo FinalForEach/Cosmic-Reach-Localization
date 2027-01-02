@@ -22,11 +22,6 @@
     "Change_Perspective": "시점 변경",
     "Reload_Shaders": "셰이더 리로드",
     "Fullscreen": "풀스크린",
-    "mouseLeftButton": "왼쪽 버튼",
-    "mouseMiddleButton": "가운데 버튼",
-    "mouseRightButton": "오른쪽 버튼",
-    "mouseBackButton": "마우스 버튼 4",
-    "mouseForwardButton": "마우스 버튼 5",
     "Controller": "컨트롤러",
     "Controllers": "컨트롤러",
     "Controller_info": "감지됨!\n아직 컨트롤러 지원이 부족합니다,\n추후 업데이트를 통해 개선됩니다."

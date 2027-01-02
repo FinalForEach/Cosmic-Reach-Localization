@@ -1,0 +1,8 @@
+{
+    "$schema": "../key_names.schema.json",
+    "mouseLeftButton": "Click stânga",
+    "mouseMiddleButton": "Rotiță",
+    "mouseRightButton": "Click dreapta",
+    "mouseBackButton": "Back Button",
+    "mouseForwardButton": "Forward Button"
+}

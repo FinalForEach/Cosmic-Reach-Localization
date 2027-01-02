@@ -20,11 +20,6 @@
   "No_Clip": "No-Clip",
   "Reload_Shaders": "Перазагрузіць шейдары",
   "Fullscreen": "На ўвесь экран",
-  "mouseLeftButton": "Левая кнопка мышы",
-  "mouseMiddleButton": "Сярэдняя кнопка мышы",
-  "mouseRightButton": "Правая кнопка мышы",
-  "mouseBackButton": "Кнопка назад",
-  "mouseForwardButton": "Кнопка ўперад",
   "Controller": "Кантролер",
   "Controllers": "Кантролеры",
   "Controller_info": " выяўлены!\nПадтрымка кантролераў яшчэ не дараспрацована,\nі будзе палепшана у навейшых версіях гульні."

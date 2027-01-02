@@ -24,11 +24,6 @@
     "Change_Perspective": "Zmień perspektywę",
     "Reload_Shaders": "Przeładuj shadery",
     "Fullscreen": "Pełny ekran",
-    "mouseLeftButton": "Lewy przycisk",
-    "mouseMiddleButton": "Środkowy przycisk",
-    "mouseRightButton": "Prawy przycisk",
-    "mouseBackButton": "Przycisk w tył",
-    "mouseForwardButton": "Przycisk do przodu",
     "Controller": "Kontroler",
     "Controllers": "Kontrolery",
     "Controller_info": " wykryto!\nWsparcie kontrolerów jest niekompletne\ni będzie ulepszane w następnych wersjach."

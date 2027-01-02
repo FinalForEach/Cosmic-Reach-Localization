@@ -22,11 +22,6 @@
   "Change_Perspective": "Perspektívaváltás",
   "Reload_Shaders": "Shaderek újratöltése",
   "Fullscreen": "Teljes képernyő",
-  "mouseLeftButton": "Bal gomb",
-  "mouseMiddleButton": "Középső gomb",
-  "mouseRightButton": "Jobb gomb",
-  "mouseBackButton": "Vissza gomb",
-  "mouseForwardButton": "Előre gomb",
   "Controller": "Kontroller",
   "Controllers": "Kontrollerek",
   "Controller_info": " érzékelve!\nA kontroller támogatás jelenleg hiányos\nés a későbbi frissítésekben javításra kerül."

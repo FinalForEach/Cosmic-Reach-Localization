@@ -24,11 +24,6 @@
     "Change_Perspective": "Perspektive wechseln",
     "Reload_Shaders": "Shader neu laden",
     "Fullscreen": "Vollbild wechseln",
-    "mouseLeftButton": "Linke Maustaste",
-    "mouseMiddleButton": "Mittlere Maustaste",
-    "mouseRightButton": "Rechte Maustaste",
-    "mouseBackButton": "Zurücktaste (Maus)",
-    "mouseForwardButton": "Vowärtstaste (Maus)",
     "Controller": "Controller",
     "Controllers": "Controller",
     "Controller_info": " erkannt!\nDie Controller-Unterstützung ist zurzeit unvollständig,\nund wird zu einem späteren Zeitpunkt hinzugefügt."
